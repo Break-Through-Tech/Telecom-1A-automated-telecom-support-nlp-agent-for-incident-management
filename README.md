@@ -47,11 +47,11 @@ Our objective was to develop an NLP-based system capable of automatically classi
 
 The system classifies customer requests into five categories:
 
-- Billing and Payment
-- Network Connectivity
-- Device and Technical Support
-- Account and Plan Management
-- Cancellation
+- Billing & Payment
+- Network & Connectivity
+- Device & Technical Support
+- Account & Plan Management
+- Cancellation & Retention
 
 Telecommunication companies receive large volumes of customer-support requests, making manual classification and prioritization time-consuming. Our solution explores how machine learning and generative AI can streamline customer-support workflows, reduce manual triage, and help support teams prioritize urgent customer concerns while maintaining human oversight.
 
@@ -63,13 +63,21 @@ Telecommunication companies receive large volumes of customer-support requests, 
 
 We utilized the Customer Support on Twitter dataset available on Kaggle, with telecom-specific classification labels provided by our Challenge Advisor.
 
-- **Original dataset size:** 76,404 tweets
-- **Filtered dataset size:** 23,928 tweets
-- **Data format:** CSV
-- **Data type:** Unstructured text with categorical labels
-- **Target classes:** Five customer-support categories
+| Dataset Characteristic | Description |
+|---|---|
+| Original training dataset | 76,404 records |
+| General / Other records removed | 52,476 |
+| Filtered dataset | 23,928 tweets |
+| Duplicate messages removed | 108 |
+| Final modeling dataset | 23,820 tweets |
+| Training dataset | 19,056 tweets |
+| Validation dataset | 4,764 tweets |
+| Separate test dataset | 3,000 tweets |
+| Data format | CSV |
+| Data type | Unstructured text with categorical labels |
+| Target classes | Five customer-support categories |
 
-We removed the General/Other category to focus on the five customer-support categories relevant to our project objective.
+We removed the General / Other category to focus on the five customer-support categories relevant to our project objective.
 
 ### Exploratory Data Analysis (EDA)
 
@@ -77,83 +85,106 @@ We conducted exploratory data analysis using Python and pandas to understand the
 
 Our analysis included:
 
-- Examining missing values and data types
-- Analyzing class distributions
-- Identifying class imbalances
-- Examining recurring keywords and customer concerns
-- Identifying duplicate and ambiguous customer messages
-- Evaluating the relevance of existing classification labels
+- Examining missing values, data types, and malformed records.
+- Analyzing class distributions and identifying class imbalances.
+- Examining recurring keywords and customer concerns.
+- Identifying duplicate and highly similar customer messages.
+- Evaluating the relevance and quality of existing classification labels.
+- Comparing characteristics of the training and test datasets.
+- Investigating potential keyword-based labeling bias.
 
-Our analysis revealed a significant class imbalance. Device and Technical Support accounted for approximately 43% of the filtered dataset, while Cancellation accounted for approximately 7%.
+Our analysis revealed a significant class imbalance. Device & Technical Support accounted for approximately 43.41% of the filtered dataset, while Cancellation & Retention accounted for approximately 7.31%.
 
 This imbalance informed our decision to incorporate class weighting during model training and evaluate performance using macro-averaged metrics rather than relying solely on accuracy.
 
 ### Data Preprocessing
 
-We developed a text preprocessing pipeline to standardize customer messages and remove unnecessary noise.
+We developed a reusable text preprocessing function to standardize customer messages and remove unnecessary noise.
 
 Our preprocessing steps included:
 
-- Removing user mentions and URLs
-- Converting text to lowercase
-- Cleaning HTML entities
-- Removing unnecessary punctuation
-- Filtering irrelevant categories
-- Transforming text into numerical features using TF-IDF
+- Decoding HTML entities using `html.unescape()`.
+- Removing user mentions and URLs.
+- Converting text to lowercase.
+- Removing punctuation and special characters.
+- Normalizing whitespace.
+- Filtering irrelevant classification categories.
+- Preserving both original and cleaned customer messages.
+- Checking for empty messages following preprocessing.
+- Identifying and removing duplicate cleaned messages before splitting the modeling dataset.
+
+A total of 108 duplicate messages were removed. No repeated cleaned messages contained conflicting classification labels.
+
+### Dataset Splitting and Data Leakage Prevention
+
+Following preprocessing and deduplication, we performed an 80/20 stratified training and validation split using a fixed random seed to ensure reproducibility.
+
+The separate 3,000-tweet test dataset was processed using the same text-cleaning function and contained 600 tweets from each customer-support category.
+
+We verified that no tweet IDs or exact cleaned messages appeared across multiple dataset splits. Class weights were calculated exclusively from the training dataset to prevent validation or test information from influencing model training.
 
 ### Data Challenges
 
 Several challenges influenced our approach:
 
-- Uneven distribution of customer-support categories
-- Duplicate or highly similar customer messages
-- Informal language, abbreviations, and inconsistent formatting
-- Ambiguous requests that could belong to multiple categories
-- Potential bias introduced by keyword-based classification labels
-
+- Uneven distribution of customer-support categories.
+- Duplicate or highly similar customer messages.
+- Informal language, abbreviations, and inconsistent formatting.
+- Ambiguous requests that could belong to multiple categories.
+- Potential bias introduced by keyword-based classification labels.
+- Differences in class distribution and message length between training and test data.
+- Repeated messages within the separate test dataset.
 ---
 
 ## 🧠 **Model Development**
+
+## Model Development
 
 ### Models Evaluated
 
 We trained and evaluated three supervised machine learning models for multiclass text classification.
 
-| Model | Purpose |
-|---|---|
-| Multinomial Naive Bayes | Establish a baseline for text classification |
-| Logistic Regression | Evaluate a linear classification approach with class weighting |
-| Random Forest | Evaluate an ensemble-based classification approach |
+| Model | Configuration | Purpose |
+|---|---|---|
+| Multinomial Naive Bayes | Default parameters, no class weights | Establish a baseline for text classification |
+| Logistic Regression | Balanced class weights, 1,000 maximum iterations, random state of 42 | Evaluate a weighted linear classification approach |
+| Random Forest | 50 estimators, balanced class weights, random state of 42 | Evaluate an ensemble-based classification approach |
+
+Random Forest was configured with 50 estimators instead of 100 to reduce training time.
 
 ### Feature Engineering
 
 We implemented Term Frequency-Inverse Document Frequency (TF-IDF) to transform customer-support messages into numerical feature vectors.
 
-TF-IDF assigns weights to words based on their frequency within individual documents and their relative importance across the dataset.
+TF-IDF assigns weights to words and phrases based on their frequency within individual documents and their relative importance across the dataset.
 
-To prevent data leakage, the TF-IDF vectorizer was fitted exclusively on the training data and subsequently applied to the validation data.
+Our TF-IDF configuration included:
+
+- Unigrams and bigrams (`ngram_range=(1, 2)`).
+- A minimum document frequency of two (`min_df=2`).
+- Sublinear term-frequency scaling (`sublinear_tf=True`).
+- A total of 39,840 extracted numerical features.
+
+To prevent data leakage, the TF-IDF vectorizer was fitted exclusively on the training dataset and subsequently applied to the validation and test datasets without refitting.
 
 ### Training and Evaluation
 
 Our model development process included:
 
-- An 80/20 training and validation split
-- TF-IDF feature extraction
-- Class weighting for Logistic Regression and Random Forest
-- Comparative evaluation across three classification models
-- Confusion matrix and classification report analysis
-- Evaluation of performance across majority and minority classes
-- Final evaluation using 3,000 held-out test tweets
+- An 80/20 stratified training and validation split.
+- TF-IDF feature extraction.
+- Training-only class weighting for Logistic Regression and Random Forest.
+- Comparative evaluation across three classification models.
+- Confusion matrix and normalized confusion matrix analysis.
+- Classification report analysis.
+- Per-class recall and F1 score analysis.
+- Analysis of frequently misclassified customer-support categories.
 
-We evaluated our models using the following metrics:
+We evaluated our models using accuracy, macro-averaged precision, macro-averaged recall, macro-averaged F1 score, and class-level classification performance.
 
-- Accuracy
-- Macro-averaged precision
-- Macro-averaged recall
-- Macro-averaged F1 score
-- Per-class classification performance
+Macro F1 was used as the primary model selection metric because it assigns equal importance to each customer-support category regardless of its representation in the dataset.
 
-Logistic Regression was selected as our final classification model due to its strong validation performance and ability to classify both majority and minority categories.
+Logistic Regression was selected as our final classification approach based on its superior validation macro F1 score and consistent recall across all five customer-support categories.
 
 ### AI Agent Development
 
