@@ -1,0 +1,21 @@
+text,label,predicted_label,confidence,needs_human,urgency,correct
+@sprintcare why did I get hit with an extra $38 this month when nothing on my end changed,Billing & Payment,Device & Technical Support,0.287,True,Low,False
+@TMobileHelp I sent money on the 3rd and your system still says I owe you,Billing & Payment,Device & Technical Support,0.4206,True,Medium,False
+@VerizonSupport the amount you took out of my checking is double what it should be,Billing & Payment,Billing & Payment,0.4289,True,Low,True
+"@ATT got a statement for a line I closed back in August, explain please",Billing & Payment,Billing & Payment,0.3272,True,Low,True
+"@Ask_Spectrum nothing loads at home since this morning, every page just spins",Network & Connectivity,Network & Connectivity,0.3153,True,Low,True
+@VerizonSupport calls keep dropping the second I walk into my apartment,Network & Connectivity,Device & Technical Support,0.3265,True,High,False
+"@TMobileHelp downtown Chicago and I have zero bars, can't even send a text",Network & Connectivity,Device & Technical Support,0.3458,True,Medium,False
+"@sprintcare streaming buffers every few seconds at night, it's unusable after 7pm",Network & Connectivity,Device & Technical Support,0.3463,True,Low,False
+@ATT my screen goes black randomly and I have to hold the button to bring it back,Device & Technical Support,Device & Technical Support,0.4835,True,Low,True
+@TMobileHelp the Galaxy I bought last week is dead by noon every day,Device & Technical Support,Device & Technical Support,0.3913,True,Medium,True
+@Ask_Spectrum the remote stopped responding and the channel guide is frozen,Device & Technical Support,Device & Technical Support,0.3996,True,Low,True
+@VerizonSupport voicemail won't play any messages since yesterday's software install,Device & Technical Support,Device & Technical Support,0.5499,False,Low,True
+@sprintcare how do I add my daughter as a line on my family setup,Account & Plan Management,Account & Plan Management,0.6071,False,Low,True
+"@ATT I need to move my mom's line under my name, what do I bring to the store",Account & Plan Management,Account & Plan Management,0.4823,True,Low,True
+@TMobileHelp can I go down to the cheaper tier without losing my Netflix perk,Account & Plan Management,Network & Connectivity,0.7953,False,Medium,False
+"@VerizonSupport I'm locked out after three wrong PIN attempts, how do I get back in",Account & Plan Management,Device & Technical Support,0.3402,True,Low,False
+"@Ask_Spectrum done with you guys, what's the process to end this contract early",Cancellation & Retention,Account & Plan Management,0.737,False,Low,False
+@sprintcare after 9 years I'm taking my family to another carrier next week,Cancellation & Retention,Cancellation & Retention,0.4266,True,Low,True
+@ATT what's the penalty if I stop before my agreement is up,Cancellation & Retention,Device & Technical Support,0.2714,True,Low,False
+"@TMobileHelp moving overseas in January so I won't need my lines anymore, how do I shut them off",Cancellation & Retention,Device & Technical Support,0.3417,True,Low,False
