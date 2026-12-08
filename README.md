@@ -16,14 +16,14 @@
 
 ## 🎯 **Project Highlights**
 
- - Developed an NLP classification model using Logistic Regression and TF-IDF to automate telecom customer-support issue classification for industry partner Verizon.
- - Achieved 80% classification accuracy on 3,000 test tweets, exceeding Verizon's 70% performance target and demonstrating the potential to streamline customer-support operations.
- - Generated actionable insights through error analysis, confidence scoring, and class distribution analysis to identify opportunities for improving automated customer-support workflows.
- - Implemented class weighting, confidence-based human escalation, and rule-based urgency scoring to address data imbalance, model reliability, and industry expectations.
- - Achieved 80% classification accuracy on 3,000 test tweets, exceeding Verizon's 70% performance target and demonstrating the potential to streamline customer-support operations.
- - Generated actionable insights through error analysis, confidence scoring, and class distribution analysis to identify opportunities for improving automated customer-support workflows.
- - Implemented class weighting, confidence-based human escalation, and rule-based urgency scoring to address data imbalance, model reliability, and industry expectations.
- -  Co-developed a Streamlit AI agent integrating Qwen 2.5 to automate response generation, ticket creation, and escalation of customer-support requests.
+- Developed an NLP classification system using Logistic Regression and TF-IDF to automate telecom customer-support issue classification for industry partner Verizon.
+- Processed 76,404 customer-support records, producing a cleaned and deduplicated modeling dataset of 23,820 tweets across five support categories.
+- Trained and evaluated three supervised machine learning models: Multinomial Naive Bayes, Logistic Regression, and Random Forest.
+- Achieved 80% classification accuracy and a 79.6% macro F1 score on 3,000 separate test tweets, exceeding Verizon's stated 70% accuracy target by 10 percentage points.
+- Implemented training-only class weighting, stratified dataset splitting, and data leakage prevention to improve model development and evaluation.
+- Conducted class-level performance analysis, confusion matrix analysis, and error analysis to identify classification weaknesses and opportunities for improvement.
+- Identified limitations associated with keyword-based labeling, repeated customer messages, and differences between validation and test data.
+- Co-developed a Streamlit AI agent integrating Qwen 2.5 to automate response generation, ticket creation, and escalation of customer-support requests.
 
 ---
 
