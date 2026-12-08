@@ -16,8 +16,6 @@
 
 ## 🎯 **Project Highlights**
 
-**Example:**
-
  - Developed an NLP classification model using Logistic Regression and TF-IDF to automate telecom customer-support issue classification for industry partner Verizon.
  - Achieved 80% classification accuracy on 3,000 test tweets, exceeding Verizon's 70% performance target and demonstrating the potential to streamline customer-support operations.
  - Generated actionable insights through error analysis, confidence scoring, and class distribution analysis to identify opportunities for improving automated customer-support workflows.
@@ -332,5 +330,3 @@ We would especially like to thank:
 - **Toby — Challenge Advisor:** For providing industry expertise, project guidance, technical feedback, and support throughout the development process.
 - **Srihari — Team Coach:** For supporting our team's collaboration, progress, and professional development throughout AI Studio.
 - **Break Through Tech AI Program Staff:** For providing the educational resources, mentorship, and opportunities that made this project possible.
-
-Finally, we would like to acknowledge every member of Team Telecom 1A for their collaboration, dedication, and contributions to the development of TelcoTriage.thers who supported your project.
