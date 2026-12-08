@@ -16,15 +16,15 @@
 
 ## 🎯 **Project Highlights**
 
-- Developed an NLP classification system using Logistic Regression and TF-IDF to automate telecom customer-support issue classification for industry partner Verizon.
-- Processed 76,404 customer-support records, producing a cleaned and deduplicated modeling dataset of 23,820 tweets across five support categories.
-- Trained and evaluated three supervised machine learning models: Multinomial Naive Bayes, Logistic Regression, and Random Forest.
-- Achieved 80% classification accuracy and a 79.6% macro F1 score on 3,000 separate test tweets, exceeding Verizon's stated 70% accuracy target by 10 percentage points.
-- Implemented training-only class weighting, stratified dataset splitting, and data leakage prevention to improve model development and evaluation.
-- Conducted class-level performance analysis, confusion matrix analysis, and error analysis to identify classification weaknesses and opportunities for improvement.
-- Identified limitations associated with keyword-based labeling, repeated customer messages, and differences between validation and test data.
-- Co-developed a Streamlit AI agent integrating Qwen 2.5 to automate response generation, ticket creation, and escalation of customer-support requests.
-
+- Developed TelcoTriage, an AI-powered telecom customer-support agent, as part of the Break Through Tech AI Studio program in partnership with Verizon.
+- Conducted exploratory data analysis and preprocessing on 76,404 customer-support tweets, producing a cleaned and deduplicated modeling dataset of 23,820 tweets.
+- Trained and evaluated three supervised machine learning models using TF-IDF feature extraction, selecting Logistic Regression based on its superior macro F1 score and class-level performance.
+- Achieved 80% classification accuracy and a 79.6% macro F1 score on 3,000 separate test tweets, exceeding Verizon's 70% classification accuracy target by 10 percentage points.
+- Improved Logistic Regression validation macro F1 from 96.8% to 98.9% through class weighting.
+- Developed a hybrid AI agent combining traditional machine learning, rule-based urgency scoring, confidence-based human escalation, and generative AI.
+- Integrated Qwen 2.5 3B, Ollama, and smolagents into an interactive Streamlit application supporting individual customer requests and batch CSV processing.
+- Implemented a confidence-based escalation mechanism that flagged 16% of test requests for human review, achieving 83.2% classification accuracy on non-escalated requests.
+- Conducted error analysis, class-level evaluation, and challenging-message testing to identify limitations and opportunities for improving automated customer-support workflows.
 ---
 
 ## 👩🏽‍💻 **Setup and Installation**
@@ -41,9 +41,11 @@
 
 ## 🏗️ **Project Overview**
 
-TelcoTriage is an AI-powered telecom customer-support agent developed as part of the Break Through Tech AI Studio program in partnership with Verizon. Throughout the Fall 2026 semester, our team, Telecom 1A, worked under the guidance of a Verizon data analyst who served as our Challenge Advisor, providing industry context and feedback throughout the development process.
+## Project Overview
 
-Our objective was to develop an NLP-based system capable of automatically classifying customer-support requests, determining their urgency, generating response drafts, creating support tickets, and escalating complex or uncertain cases for human review.
+TelcoTriage is an AI-powered telecom customer-support agent developed as part of the Break Through Tech AI Studio program in partnership with Verizon. Throughout the Fall 2026 semester, our team, Telecom 1A, worked under the guidance of our Verizon Challenge Advisor, who provided industry context and feedback throughout the development process.
+
+Our objective was to develop an NLP-based system capable of automatically classifying customer-support requests, determining their urgency, generating response drafts, creating structured support tickets, and flagging uncertain cases for human review.
 
 The system classifies customer requests into five categories:
 
@@ -53,22 +55,57 @@ The system classifies customer requests into five categories:
 - Account & Plan Management
 - Cancellation & Retention
 
-Telecommunication companies receive large volumes of customer-support requests, making manual classification and prioritization time-consuming. Our solution explores how machine learning and generative AI can streamline customer-support workflows, reduce manual triage, and help support teams prioritize urgent customer concerns while maintaining human oversight.
+Telecommunication companies receive large volumes of customer-support requests, making manual classification and prioritization time-consuming. Incorrect routing can also result in customers being transferred between departments and repeatedly explaining their concerns.
+
+Our solution explores how traditional machine learning, generative AI, and human-in-the-loop decision-making can streamline customer-support workflows, reduce manual triage, and help support teams prioritize urgent customer concerns.
+
+Verizon established a classification accuracy target of 70% for the project.
+
+### Business Value
+
+TelcoTriage demonstrates the potential to:
+
+- Reduce unnecessary transfers by identifying the appropriate support category from the customer's initial message.
+- Prioritize urgent customer concerns using automated urgency scoring.
+- Reduce repetitive work by generating response drafts and structured support tickets.
+- Direct uncertain classification predictions to human reviewers.
+- Support high-volume customer-service workflows through batch processing.
+
+These benefits represent potential operational improvements demonstrated through prototype testing rather than measured outcomes from a live customer-support environment.
 
 ---
 
+## Project Approach
+
+| Phase | Milestone | Key Activities |
+|---|---|---|
+| September | Data Exploration & Preprocessing | Exploratory data analysis, category filtering, text normalization, class imbalance analysis, deduplication, and dataset splitting |
+| October | Model Training & Evaluation | TF-IDF feature extraction, class weighting, training three classification models, comparative evaluation, and model selection |
+| November | AI Agent Development | Model integration, confidence-based escalation, urgency scoring, generative AI response drafting, ticket creation, and Streamlit development |
+| Final Evaluation | Testing & Analysis | Batch evaluation on 3,000 test tweets, class-level error analysis, confidence analysis, challenging-message testing, and identification of limitations |
+
 ## 📊 **Data Exploration**
+
+## Data Exploration
 
 ### Dataset
 
-We utilized the Customer Support on Twitter dataset available on Kaggle, with telecom-specific classification labels provided by our Challenge Advisor.
+We utilized Kaggle's Customer Support on Twitter dataset, with telecom-specific classification labels provided by our Challenge Advisor.
+
+The dataset included customer-support messages directed toward five telecommunications providers:
+
+- Verizon
+- AT&T
+- T-Mobile
+- Sprint
+- Spectrum
 
 | Dataset Characteristic | Description |
 |---|---|
-| Original training dataset | 76,404 records |
+| Original training-source dataset | 76,404 records |
 | General / Other records removed | 52,476 |
 | Filtered dataset | 23,928 tweets |
-| Duplicate messages removed | 108 |
+| Duplicate cleaned messages removed | 108 |
 | Final modeling dataset | 23,820 tweets |
 | Training dataset | 19,056 tweets |
 | Validation dataset | 4,764 tweets |
@@ -89,11 +126,25 @@ Our analysis included:
 - Analyzing class distributions and identifying class imbalances.
 - Examining recurring keywords and customer concerns.
 - Identifying duplicate and highly similar customer messages.
-- Evaluating the relevance and quality of existing classification labels.
-- Comparing characteristics of the training and test datasets.
-- Investigating potential keyword-based labeling bias.
+- Analyzing message lengths across customer-support categories.
+- Examining differences in customer concerns across telecommunications providers.
+- Investigating temporal patterns in customer-support requests.
+- Evaluating the relevance and potential bias of existing classification labels.
+- Comparing characteristics of the modeling and test datasets.
 
-Our analysis revealed a significant class imbalance. Device & Technical Support accounted for approximately 43.41% of the filtered dataset, while Cancellation & Retention accounted for approximately 7.31%.
+### Class Distribution
+
+Following the removal of General / Other, the dataset contained the following distribution:
+
+| Category | Tweet Count | Percentage |
+|---|---:|---:|
+| Device & Technical Support | 10,387 | 43.41% |
+| Network & Connectivity | 6,085 | 25.43% |
+| Billing & Payment | 3,088 | 12.91% |
+| Account & Plan Management | 2,619 | 10.95% |
+| Cancellation & Retention | 1,749 | 7.31% |
+
+Device & Technical Support was approximately six times more prevalent than Cancellation & Retention.
 
 This imbalance informed our decision to incorporate class weighting during model training and evaluate performance using macro-averaged metrics rather than relying solely on accuracy.
 
@@ -106,22 +157,27 @@ Our preprocessing steps included:
 - Decoding HTML entities using `html.unescape()`.
 - Removing user mentions and URLs.
 - Converting text to lowercase.
-- Removing punctuation and special characters.
+- Removing apostrophes while preserving contractions as single tokens.
+- Removing unnecessary punctuation and special characters.
 - Normalizing whitespace.
 - Filtering irrelevant classification categories.
 - Preserving both original and cleaned customer messages.
 - Checking for empty messages following preprocessing.
-- Identifying and removing duplicate cleaned messages before splitting the modeling dataset.
+- Removing duplicate cleaned messages before dataset splitting.
 
-A total of 108 duplicate messages were removed. No repeated cleaned messages contained conflicting classification labels.
+No customer messages became empty following preprocessing. We removed 108 duplicate cleaned messages, leaving 23,820 records for model development. No conflicting classification labels were identified among these duplicates.
+
+The same preprocessing function was subsequently incorporated into the AI agent to ensure consistency between model training and incoming customer requests.
 
 ### Dataset Splitting and Data Leakage Prevention
 
-Following preprocessing and deduplication, we performed an 80/20 stratified training and validation split using a fixed random seed to ensure reproducibility.
+We performed an 80/20 stratified training and validation split using a fixed random seed of 42 to maintain class distributions and ensure reproducibility.
 
-The separate 3,000-tweet test dataset was processed using the same text-cleaning function and contained 600 tweets from each customer-support category.
+The separate 3,000-tweet test dataset contained 600 tweets from each of the five customer-support categories.
 
-We verified that no tweet IDs or exact cleaned messages appeared across multiple dataset splits. Class weights were calculated exclusively from the training dataset to prevent validation or test information from influencing model training.
+We verified that no tweet IDs or exact cleaned messages appeared across the training, validation, and test datasets.
+
+The TF-IDF vectorizer and class weights were fitted or calculated exclusively using training data.
 
 ### Data Challenges
 
@@ -132,9 +188,11 @@ Several challenges influenced our approach:
 - Informal language, abbreviations, and inconsistent formatting.
 - Ambiguous requests that could belong to multiple categories.
 - Potential bias introduced by keyword-based classification labels.
-- Differences in class distribution and message length between training and test data.
-- Repeated messages within the separate test dataset.
----
+- Differences in message length and class distribution between modeling and test datasets.
+
+Our analysis found that approximately 86–96% of tweets within each training-source category contained obvious category-specific keywords, suggesting that keyword-based labeling may have influenced the dataset.
+
+This finding became particularly important when interpreting the difference between validation and test performance.
 
 ## 🧠 **Model Development**
 
@@ -144,13 +202,15 @@ Several challenges influenced our approach:
 
 We trained and evaluated three supervised machine learning models for multiclass text classification.
 
-| Model | Configuration | Purpose |
-|---|---|---|
-| Multinomial Naive Bayes | Default parameters, no class weights | Establish a baseline for text classification |
-| Logistic Regression | Balanced class weights, 1,000 maximum iterations, random state of 42 | Evaluate a weighted linear classification approach |
-| Random Forest | 50 estimators, balanced class weights, random state of 42 | Evaluate an ensemble-based classification approach |
+| Model | Purpose |
+|---|---|
+| Multinomial Naive Bayes | Establish a baseline for text classification without class weighting |
+| Logistic Regression | Evaluate a linear classification approach with balanced class weights |
+| Random Forest | Evaluate an ensemble-based classification approach with balanced class weights |
 
-Random Forest was configured with 50 estimators instead of 100 to reduce training time.
+Logistic Regression was trained with a maximum of 1,000 iterations and a random state of 42.
+
+Random Forest was configured with 50 decision trees instead of 100 to reduce training time, using a random state of 42.
 
 ### Feature Engineering
 
@@ -161,11 +221,36 @@ TF-IDF assigns weights to words and phrases based on their frequency within indi
 Our TF-IDF configuration included:
 
 - Unigrams and bigrams (`ngram_range=(1, 2)`).
-- A minimum document frequency of two (`min_df=2`).
+- Minimum document frequency of two (`min_df=2`).
 - Sublinear term-frequency scaling (`sublinear_tf=True`).
-- A total of 39,840 extracted numerical features.
+- 39,840 extracted numerical features.
 
-To prevent data leakage, the TF-IDF vectorizer was fitted exclusively on the training dataset and subsequently applied to the validation and test datasets without refitting.
+To prevent data leakage, the TF-IDF vectorizer was fitted exclusively on the training dataset and subsequently applied to validation and test data without refitting.
+
+### Class Weighting
+
+We calculated balanced class weights using scikit-learn's `compute_class_weight()` function exclusively on the training labels.
+
+| Category | Class Weight |
+|---|---:|
+| Device & Technical Support | 0.460 |
+| Network & Connectivity | 0.788 |
+| Billing & Payment | 1.551 |
+| Account & Plan Management | 1.824 |
+| Cancellation & Retention | 2.734 |
+
+Class weighting assigned greater importance to underrepresented categories during model training.
+
+An initial Logistic Regression experiment compared performance with and without class weighting.
+
+| Metric | Without Class Weights | With Class Weights |
+|---|---:|---:|
+| Accuracy | 97.5% | 99.1% |
+| Macro F1 | 96.8% | 98.9% |
+| Cancellation F1 | 93.8% | 98.6% |
+| Account Management F1 | 96.1% | 99.2% |
+
+These results supported our decision to apply class weighting to Logistic Regression and Random Forest while retaining Multinomial Naive Bayes as an unweighted baseline.
 
 ### Training and Evaluation
 
@@ -173,55 +258,95 @@ Our model development process included:
 
 - An 80/20 stratified training and validation split.
 - TF-IDF feature extraction.
-- Training-only class weighting for Logistic Regression and Random Forest.
+- Training-only class weighting.
 - Comparative evaluation across three classification models.
 - Confusion matrix and normalized confusion matrix analysis.
 - Classification report analysis.
-- Per-class recall and F1 score analysis.
+- Per-class recall and F1 score evaluation.
 - Analysis of frequently misclassified customer-support categories.
 
-We evaluated our models using accuracy, macro-averaged precision, macro-averaged recall, macro-averaged F1 score, and class-level classification performance.
+We evaluated our models using the following metrics:
 
-Macro F1 was used as the primary model selection metric because it assigns equal importance to each customer-support category regardless of its representation in the dataset.
+- Accuracy
+- Macro-averaged precision
+- Macro-averaged recall
+- Macro-averaged F1 score
+- Per-class classification performance
 
-Logistic Regression was selected as our final classification approach based on its superior validation macro F1 score and consistent recall across all five customer-support categories.
+Macro F1 was selected as our primary model selection metric because it assigns equal importance to all five customer-support categories regardless of their representation in the dataset.
+
+Logistic Regression was selected as our final classification model due to its superior validation performance, consistent recall across all five categories, and ability to provide class probability estimates for confidence-based escalation.
 
 ### AI Agent Development
 
-After selecting our classification model, we integrated it into an AI-powered customer-support agent.
+## AI Agent Development
 
-The agent combines traditional machine learning, rule-based decision-making, and generative AI to support an end-to-end customer-support workflow.
+After selecting Logistic Regression as our classification model, we integrated it into an AI-powered customer-support agent.
 
-The system performs the following operations:
+TelcoTriage combines traditional machine learning, rule-based decision-making, and generative AI to support an end-to-end customer-support workflow.
 
-1. Receives and preprocesses a customer-support message.
-2. Predicts the customer-support category using Logistic Regression.
-3. Evaluates the classification confidence.
-4. Determines the urgency of the customer request.
-5. Generates a customer-support response draft using Qwen 2.5.
-6. Creates a structured support ticket.
-7. Routes low-confidence cases for human review.
+### Agent Workflow
 
-A classification confidence threshold of 50% was implemented to determine when a request should be escalated for human review.
+The agent processes customer-support messages through six primary stages:
 
-We also implemented template-based response generation as a fallback mechanism.
+1. **Text Preprocessing:** Applies the same reusable text-cleaning function used during model training and transforms the cleaned message using the trained TF-IDF vectorizer.
 
-### Technical Stack
+2. **Classification:** Uses Logistic Regression to predict one of the five customer-support categories.
+
+3. **Confidence Evaluation:** Evaluates the predicted classification probability. Requests with confidence below 50% are flagged for human review.
+
+4. **Urgency Scoring:** Applies rule-based logic to determine whether a request has low, medium, or high urgency based on indicators such as outages, repeated issues, frustration, and disruption to customer activities.
+
+5. **Response Generation:** Uses Qwen 2.5 3B, running locally through Ollama and integrated using smolagents, to generate a suggested customer-support reply.
+
+6. **Ticket Creation:** Generates a structured support ticket containing the predicted category, urgency level, issue summary, and recommended next step.
+
+The classification model determines the customer-support category, while the large language model is responsible for response drafting. This separation maintains consistency in classification decisions while enabling more flexible customer-support responses.
+
+A template-based response mechanism was implemented as a fallback when the local language model is unavailable.
+
+### Streamlit Application
+
+We developed an interactive Streamlit application that allows users to:
+
+- Enter individual customer-support messages.
+- View predicted categories and confidence scores.
+- Examine probability scores across all five categories.
+- View urgency classifications.
+- Review suggested customer-support replies.
+- Generate structured support tickets.
+- Identify requests flagged for human review.
+- Upload CSV files for batch processing.
+- Examine aggregate classification and urgency distributions.
+
+The application supports both individual customer-support requests and large-scale batch evaluation.
+
+### Software Testing
+
+The agent was developed alongside a suite of 65 automated software tests.
+
+We also evaluated the agent through batch testing and manually constructed challenging customer-support messages to examine classification performance and confidence-based escalation.
+
+## Technical Stack
 
 | Technology | Application |
 |---|---|
 | Python | Data processing, model development, and agent logic |
 | pandas | Data manipulation and exploratory data analysis |
-| scikit-learn | Feature extraction, model training, and evaluation |
+| NumPy | Numerical operations and data analysis |
+| Matplotlib | Data visualization and model evaluation |
+| scikit-learn | Feature extraction, class weighting, model training, and evaluation |
 | TF-IDF | Text feature extraction |
-| Logistic Regression | Customer-support classification |
-| Qwen 2.5 | AI-generated customer-support response drafts |
+| Multinomial Naive Bayes | Baseline classification model |
+| Logistic Regression | Final customer-support classification model |
+| Random Forest | Ensemble classification model |
+| Qwen 2.5 3B | AI-generated customer-support response drafts |
 | Ollama | Local large language model execution |
 | smolagents | AI agent orchestration |
-| Streamlit | Interactive user interface |
-| Google Colab | Model experimentation and collaborative development |
-| GitHub | Version control and team collaboration |
-
+| Streamlit | Interactive user interface and batch processing |
+| Google Colab | Data exploration, model experimentation, and collaborative development |
+| GitHub | Version control, documentation, and team collaboration |
+| GitHub Issues & Projects | Milestone planning and task management |
 ---
 
 ## 📈 **Results & Key Findings**
@@ -232,100 +357,160 @@ We also implemented template-based response generation as a fallback mechanism.
 |---|---:|---:|---:|---:|
 | Multinomial Naive Bayes | 69.6% | 91.0% | 47.1% | 51.1% |
 | Logistic Regression | 99.1% | 99.0% | 98.9% | 98.9% |
-| Random Forest | 96.6% | 98.2% | 94.2% | 96.1% |
+| Random Forest | 96.6% | 98.2% | 94.2% | 96.0% |
 
-Logistic Regression demonstrated the strongest overall validation performance and maintained more consistent classification performance across the five customer-support categories.
+Logistic Regression demonstrated the strongest overall validation performance and maintained recall above 98% across all five customer-support categories.
 
-Naive Bayes and Random Forest showed a greater tendency to misclassify minority categories as Device and Technical Support, the largest category in the dataset.
+Multinomial Naive Bayes showed a greater tendency to misclassify minority categories as Device & Technical Support, the largest category in the dataset. Its validation recall for Cancellation & Retention was approximately 11%.
 
-However, the high validation performance may have been influenced by keyword-based labeling and repeated patterns within the dataset. Therefore, final agent performance was evaluated separately using held-out test data.
+Random Forest demonstrated substantially stronger performance than Naive Bayes but remained below Logistic Regression in macro F1 and minority-class recall.
 
-### Final AI Agent Performance
+However, the unusually high validation performance may have been influenced by keyword-based labeling patterns shared between the training and validation datasets.
 
-After completing development, we froze the agent and evaluated its performance on 3,000 held-out customer-support tweets.
+### Final Classification and Agent Evaluation
+
+We evaluated the completed agent using a separate, balanced dataset of 3,000 customer-support tweets excluded from model training.
+
+The dataset was also used during an initial Logistic Regression sanity check in the preprocessing stage.
 
 | Metric | Result |
 |---|---:|
 | Test dataset size | 3,000 tweets |
-| Classification accuracy | 80% |
+| Classification accuracy | 80.0% |
 | Macro F1 score | 79.6% |
-| Verizon's accuracy target | 70% |
+| Verizon's classification accuracy target | 70.0% |
 | Performance above target | 10 percentage points |
-| Requests escalated for human review | 16% |
-| Requests classified as high urgency | 6% |
-| Accuracy on non-escalated requests | 83% |
-| Accuracy on escalated requests | 63% |
+| Requests flagged for human review | 16.0% |
+| Requests classified as high urgency | Approximately 6% |
+| Classification accuracy on non-escalated requests | 83.2% |
+| Classification accuracy on escalated requests | 62.9% |
 | Automated software tests | 65 |
 
-Our final agent exceeded Verizon's classification accuracy target by 10 percentage points, demonstrating the potential of combining traditional machine learning with generative AI and human-in-the-loop decision-making.
+Our final classification accuracy exceeded Verizon's performance target by 10 percentage points.
 
-### Model Reliability and Class-Level Performance
+These classification metrics evaluate the correctness of predicted customer-support categories. Response quality, urgency accuracy, and overall operational effectiveness require additional evaluation.
 
-We evaluated performance across all five customer-support categories to understand how class imbalance influenced classification outcomes.
+### Test Performance by Category
 
-Class weighting helped address the underrepresentation of minority categories, particularly Cancellation.
+| Customer-Support Category | Test Recall |
+|---|---:|
+| Device & Technical Support | Approximately 99% |
+| Billing & Payment | Approximately 91% |
+| Account & Plan Management | Approximately 80% |
+| Network & Connectivity | Approximately 66% |
+| Cancellation & Retention | Approximately 63% |
 
-Additionally, our confidence-based escalation mechanism allowed the agent to identify uncertain predictions and route them for human review rather than automatically processing every request.
+The largest classification weaknesses were observed in Network & Connectivity and Cancellation & Retention.
 
-The higher accuracy observed among non-escalated requests suggests that confidence-based routing can help distinguish relatively reliable predictions from more challenging cases.
+### Error Analysis
 
-This analysis focused on class-level performance and reliability. Demographic fairness was not evaluated.
+Classification accuracy declined from 99.1% on validation data to 80.0% on the separate test dataset.
+
+Our analysis identified several recurring misclassification patterns:
+
+- 150 Network & Connectivity tweets were classified as Device & Technical Support.
+- 214 Cancellation & Retention tweets were classified as Billing & Payment or Account & Plan Management.
+
+For example, a customer reporting slow internet after restarting a router may be classified as Device & Technical Support because the message contains device-related terminology.
+
+Similarly, a customer considering switching providers because a competitor offers a lower price may be classified as Billing & Payment due to pricing-related keywords.
+
+These findings suggest that the model relies heavily on category-specific vocabulary and may struggle to distinguish customer intent when multiple categories share similar terminology.
+
+### Confidence-Based Escalation
+
+We implemented a 50% classification confidence threshold to flag uncertain requests for human review.
+
+The agent flagged 16% of the test dataset for human review. Classification accuracy was 83.2% among non-escalated requests compared with 62.9% among escalated requests.
+
+The 20.3-percentage-point difference suggests that confidence-based escalation helps distinguish relatively reliable predictions from more challenging cases.
+
+However, confidence scores do not guarantee prediction correctness, and additional threshold calibration may be necessary.
 
 ### Challenging Customer Requests
 
-We additionally evaluated the agent using 20 challenging customer-support messages that lacked obvious category-specific keywords.
+We additionally evaluated the agent using 20 manually constructed customer-support messages that lacked obvious category-specific keywords.
 
-- Classification accuracy: 50%
-- Requests escalated for human review: 16 out of 20
+| Metric | Result |
+|---|---:|
+| Challenging messages | 20 |
+| Correct classifications | 10 |
+| Classification accuracy | 50% |
+| Requests flagged for human review | 16 |
+| Escalation rate | 80% |
 
-These results highlighted the model's limitations when interpreting ambiguous language and customer concerns without explicit keywords.
+These results highlighted the limitations of TF-IDF-based classification when interpreting ambiguous customer concerns without explicit category-specific terminology.
 
-However, the escalation mechanism successfully identified many of these challenging requests as requiring additional human review.
+Nevertheless, the escalation mechanism identified many of these challenging requests as requiring additional human review.
+
+### Model Reliability and Class-Level Performance
+
+Our evaluation examined performance across majority and minority customer-support categories.
+
+Class weighting improved Logistic Regression's validation performance, particularly for underrepresented categories such as Cancellation & Retention.
+
+Confidence-based escalation provided an additional mechanism for managing uncertain predictions rather than automatically processing every customer request.
+
+This analysis focused on class-level performance and model reliability. Demographic fairness was not evaluated.
 
 ### Key Findings
 
-- Logistic Regression provided the strongest validation performance among the three models evaluated.
-- Class weighting helped address imbalanced customer-support categories.
-- High validation accuracy did not necessarily translate into equally high final test accuracy.
-- Keyword-based labeling and duplicate messages may influence model evaluation.
+- Logistic Regression achieved the strongest validation performance among the three evaluated models.
+- Class weighting improved classification performance across majority and minority categories.
+- High validation accuracy did not necessarily translate into equally high test accuracy.
+- Network & Connectivity and Cancellation & Retention were the most challenging categories in the separate test dataset.
+- Keyword-based labeling and repeated customer messages may influence evaluation results.
 - Confidence-based escalation provides a mechanism for managing uncertain predictions.
-- Combining machine learning, generative AI, and rule-based logic enables a more comprehensive customer-support workflow than classification alone.
-
+- Combining traditional machine learning, generative AI, and rule-based logic enables a more comprehensive customer-support workflow than classification alone.
+- The completed prototype exceeded Verizon's classification accuracy target while identifying important opportunities for improving real-world reliability.
 ---
 
 ## 🚀 **Next Steps**
 
 ### Current Limitations
 
-Although our AI agent exceeded the project performance target, several limitations remain:
+Although our classification system exceeded the project performance target, several limitations remain:
 
-- The dataset contains duplicate or highly similar customer messages.
-- Only 897 distinct sentences were identified among the 3,000 final test entries.
-- Keyword-based labeling may introduce bias and inflate validation performance.
-- TF-IDF may struggle to capture contextual meaning, sarcasm, and ambiguous customer concerns.
-- The agent currently classifies requests into five predefined categories.
-- The confidence threshold may require additional calibration.
+- Approximately 86–96% of tweets within each training-source category contain obvious category-specific keywords, suggesting potential keyword-based labeling bias.
+- The separate test dataset contains repeated and highly similar customer messages.
+- After masking numerical values, only 897 distinct message patterns were identified among the 3,000 test entries.
+- Some customer-support requests have ambiguous classification labels and could reasonably belong to multiple categories.
+- TF-IDF may struggle to capture contextual meaning, sarcasm, and customer intent when obvious keywords are absent.
+- Differences in class distribution and message characteristics between modeling and test datasets may influence evaluation results.
+- The separate test dataset was used during an initial modeling sanity check.
+- The agent currently supports five predefined customer-support categories.
+- Classification confidence thresholds and urgency scoring may require additional calibration.
 - Generated responses require further evaluation for factual accuracy, relevance, and consistency.
 - The prototype has not been evaluated in a live customer-support environment.
 
 ### Future Improvements
 
-With additional time and resources, we would explore:
+#### 1. Improve Dataset Quality and Labeling
 
-- Collecting more diverse and independently labeled telecom customer-support data.
-- Removing duplicate messages before splitting datasets.
-- Expanding the representation of minority customer-support categories.
-- Experimenting with transformer-based NLP models such as BERT and DistilBERT.
-- Exploring semantic embeddings to improve contextual understanding.
-- Optimizing classification confidence thresholds and urgency scoring.
-- Supporting multilingual customer-support requests.
-- Evaluating generated responses through human feedback.
-- Expanding the agent's ability to handle multi-intent customer requests.
-- Exploring integration with existing customer relationship management (CRM) and ticketing systems.
-- Monitoring model performance and data drift over time.
+- Collect more diverse and independently labeled telecom customer-support data.
+- Manually label customer messages that lack obvious category-specific keywords.
+- Remove repeated messages within evaluation datasets and identify near-duplicate messages across datasets.
+- Establish a new, untouched final evaluation dataset.
+- Expand the representation of minority customer-support categories.
+- Explore support for messages containing multiple customer concerns.
+
+#### 2. Explore Context-Aware Classification Models
+
+- Experiment with pretrained transformer-based NLP models such as BERT and DistilBERT.
+- Explore semantic embeddings to improve contextual understanding.
+- Improve classification of ambiguous requests and messages containing overlapping category terminology.
+- Optimize confidence thresholds and urgency scoring.
+- Explore multilingual customer-support classification.
+
+#### 3. Develop a Customer-Support Dashboard
+
+- Develop a centralized dashboard displaying customer-support queues by category and urgency.
+- Allow support staff to review escalated requests and provide classification corrections.
+- Collect human feedback on generated response drafts.
+- Explore integration with existing customer relationship management (CRM) and ticketing systems.
+- Monitor model performance and data drift over time.
 
 These improvements could help increase the system's reliability, scalability, and suitability for real-world customer-support environments.
-
 ---
 
 ## 📝 **License**
