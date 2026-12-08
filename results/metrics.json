@@ -1,0 +1,109 @@
+{
+  "test": {
+    "rows": 3000,
+    "accuracy": 0.7997,
+    "macro_f1": 0.7958,
+    "sent_to_human_rate": 0.16,
+    "accuracy_when_confident": 0.8321,
+    "accuracy_when_flagged": 0.6292,
+    "per_class": {
+      "Device & Technical Support": {
+        "precision": 0.7563,
+        "recall": 0.9933,
+        "f1": 0.8588,
+        "support": 600
+      },
+      "Network & Connectivity": {
+        "precision": 0.99,
+        "recall": 0.66,
+        "f1": 0.792,
+        "support": 600
+      },
+      "Billing & Payment": {
+        "precision": 0.7686,
+        "recall": 0.9133,
+        "f1": 0.8347,
+        "support": 600
+      },
+      "Account & Plan Management": {
+        "precision": 0.709,
+        "recall": 0.8,
+        "f1": 0.7518,
+        "support": 600
+      },
+      "Cancellation & Retention": {
+        "precision": 0.8981,
+        "recall": 0.6317,
+        "f1": 0.7417,
+        "support": 600
+      }
+    },
+    "top_confusions": [
+      {
+        "actual": "Network & Connectivity",
+        "predicted": "Device & Technical Support",
+        "count": 150
+      },
+      {
+        "actual": "Cancellation & Retention",
+        "predicted": "Account & Plan Management",
+        "count": 107
+      },
+      {
+        "actual": "Cancellation & Retention",
+        "predicted": "Billing & Payment",
+        "count": 107
+      },
+      {
+        "actual": "Account & Plan Management",
+        "predicted": "Billing & Payment",
+        "count": 55
+      },
+      {
+        "actual": "Network & Connectivity",
+        "predicted": "Account & Plan Management",
+        "count": 51
+      }
+    ]
+  },
+  "hard_tweets": {
+    "rows": 20,
+    "accuracy": 0.5,
+    "macro_f1": 0.4943,
+    "sent_to_human_rate": 0.8,
+    "accuracy_when_confident": 0.5,
+    "accuracy_when_flagged": 0.5,
+    "per_class": {
+      "Device & Technical Support": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "support": 4
+      },
+      "Network & Connectivity": {
+        "precision": 0.5,
+        "recall": 0.25,
+        "f1": 0.3333,
+        "support": 4
+      },
+      "Billing & Payment": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "support": 4
+      },
+      "Account & Plan Management": {
+        "precision": 0.6667,
+        "recall": 0.5,
+        "f1": 0.5714,
+        "support": 4
+      },
+      "Cancellation & Retention": {
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "support": 4
+      }
+    }
+  }
+}

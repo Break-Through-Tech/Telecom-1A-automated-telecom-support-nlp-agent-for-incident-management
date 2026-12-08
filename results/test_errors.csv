@@ -1,0 +1,602 @@
+tweet_id,text,true_label,predicted_label,confidence,needs_human,urgency
+3000175,@ATT being charged $100 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.6247,False,Low
+3000635,@ATT my entire building lost service 2 hours ago on my street. Are you aware of this?,Network & Connectivity,Device & Technical Support,0.296,True,High
+3001194,@ATT can't make or receive calls at work. This has been going on for a week.,Network & Connectivity,Device & Technical Support,0.3828,True,Low
+3000798,@Ask_Spectrum my upload speed is 8Mbps on a 500Mbps plan everywhere I go. Problem in my area?,Network & Connectivity,Account & Plan Management,0.8064,False,Low
+3001152,@ATT I'm getting 10Mbps on a 1Gbps plan at home. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.8437,False,Low
+3000396,@Ask_Spectrum I cancelled my service last month and you still charged me $75. Fix this now.,Billing & Payment,Cancellation & Retention,0.5223,False,Medium
+3002702,@TMobileHelp I never signed a new contract but you're charging a $75 early termination fee.,Cancellation & Retention,Account & Plan Management,0.517,False,Low
+3001101,@sprintcare restarted the router multiple times in my area and still getting 5Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.8791,False,Medium
+3001963,@ATT you're billing me under the wrong name. Tried to fix this 5 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3002764,@TMobileHelp I never signed a new contract but you're charging a $150 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5419,False,Low
+3002698,@Ask_Spectrum I was promised no cancellation fee but now you're saying there is one of $120. Explain.,Cancellation & Retention,Billing & Payment,0.5151,False,Low
+3001106,@ATT I'm getting 8Mbps on a unlimited plan at work. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.9481,False,Low
+3001884,@VerizonSupport added 4 lines a week ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5467,False,Medium
+3002464,@sprintcare competitor offered me 500Mbps unlimited for $75 less. Have 3 days to decide.,Cancellation & Retention,Billing & Payment,0.3364,True,Medium
+3000782,@TMobileHelp WiFi is so slow tonight I can't even load a webpage everywhere I go. What is happening?,Network & Connectivity,Device & Technical Support,0.6682,False,Low
+3002497,@VerizonSupport competitor offered me 500Mbps unlimited for $100 less. Have a month to decide.,Cancellation & Retention,Billing & Payment,0.4094,True,Low
+3001832,@Ask_Spectrum added all my lines 2 weeks ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.542,False,Medium
+3002506,@VerizonSupport want to downgrade to a cheaper plan instead of cancelling. What are my options?,Cancellation & Retention,Account & Plan Management,0.7064,False,Low
+3002872,@VerizonSupport if I don't get a resolution today I am cancelling all my lines on my account.,Cancellation & Retention,Account & Plan Management,0.9169,False,Low
+3001876,@VerizonSupport you cancelled one of my lines without my permission. I need it restored.,Account & Plan Management,Cancellation & Retention,0.6863,False,Low
+3002853,@ATT competitor offered me 1Gbps unlimited for $40 less. Have 3 weeks to decide.,Cancellation & Retention,Billing & Payment,0.3484,True,Medium
+3000561,@TMobileHelp being charged $75 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.5948,False,Low
+3000636,@VerizonSupport restarted the router twice on my street and still getting 5Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.9013,False,Medium
+3001002,@sprintcare 5G shows on my phone at work but speeds are slower than 10Mbps.,Network & Connectivity,Device & Technical Support,0.9343,False,Low
+3000716,@ATT can't make or receive calls on my street. This has been going on for a month.,Network & Connectivity,Device & Technical Support,0.3758,True,Low
+3002968,@ATT just want a simple cancellation. Why does this have to be so difficult after multiple times tries?,Cancellation & Retention,Device & Technical Support,0.2788,True,Medium
+3002495,@Ask_Spectrum I never signed a new contract but you're charging a $120 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5318,False,Low
+3001056,@TMobileHelp 3 bars of signal on my street but calls drop every time. Been 10 days now.,Network & Connectivity,Device & Technical Support,0.3246,True,Medium
+3002915,@ATT competitor offered me unlimited unlimited for $120 less. Have a month to decide.,Cancellation & Retention,Billing & Payment,0.3473,True,Low
+3000867,@TMobileHelp I'm getting 2Mbps on a 200Mbps plan at home. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.8698,False,Low
+3002909,@ATT I switched 3 weeks ago and you're still charging me $15. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6549,False,Medium
+3002956,@sprintcare I switched 2 weeks ago and you're still charging me $120. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6518,False,Medium
+3002983,@TMobileHelp I never signed a new contract but you're charging a $20 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5683,False,Low
+3002722,@Ask_Spectrum this is my last warning. Fix the issue or I'm cancelling 4 lines on my account.,Cancellation & Retention,Account & Plan Management,0.897,False,Low
+3002672,@Ask_Spectrum want to downgrade to a cheaper plan instead of cancelling. What are my options?,Cancellation & Retention,Account & Plan Management,0.7064,False,Low
+3002800,@VerizonSupport competitor is offering unlimited for $15 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3012,True,Low
+3000504,@sprintcare being charged $50 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.5784,False,Low
+3002721,@ATT competitor offered me 500Mbps unlimited for $120 less. Have 3 weeks to decide.,Cancellation & Retention,Billing & Payment,0.3379,True,Medium
+3002995,@ATT I switched 3 days ago and you're still charging me $40. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6332,False,Medium
+3001852,@ATT the website won't let me update my payment method. Been trying for a week.,Account & Plan Management,Billing & Payment,0.6542,False,Low
+3002772,@ATT competitor offered me unlimited unlimited for $75 less. Have 10 days to decide.,Cancellation & Retention,Billing & Payment,0.2816,True,Medium
+3001808,@VerizonSupport added all my lines 2 weeks ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.542,False,Medium
+3002766,@sprintcare if I don't get a resolution today I am cancelling all my lines on my account.,Cancellation & Retention,Account & Plan Management,0.9169,False,Low
+3002424,@VerizonSupport please send me a written confirmation that my account has been cancelled.,Cancellation & Retention,Account & Plan Management,0.9024,False,Low
+3000176,@Ask_Spectrum being charged $50 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.5784,False,Low
+3001932,@VerizonSupport the website won't let me update my payment method. Been trying for 3 days.,Account & Plan Management,Billing & Payment,0.6979,False,Medium
+3000913,@sprintcare WiFi is so slow tonight I can't even load a webpage at my house. What is happening?,Network & Connectivity,Device & Technical Support,0.6959,False,Low
+3002385,@VerizonSupport you're billing me under the wrong name. Tried to fix this 3 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3002931,@TMobileHelp competitor is offering 100Mbps for $25 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3561,True,Low
+3001105,@VerizonSupport I have 4 bars of LTE on my street but my data isn't working. Something is wrong.,Network & Connectivity,Device & Technical Support,0.4124,True,Low
+3002842,@VerizonSupport I was promised no cancellation fee but now you're saying there is one of $150. Explain.,Cancellation & Retention,Billing & Payment,0.5471,False,Low
+3002432,@sprintcare competitor offered me 100Mbps unlimited for $50 less. Have 3 days to decide.,Cancellation & Retention,Billing & Payment,0.3166,True,Medium
+3000935,@Ask_Spectrum my router keeps losing connection overnight at work. Have to restart it every morning.,Network & Connectivity,Device & Technical Support,0.6724,False,Medium
+3000932,@ATT restarted the router 5 times in my area and still getting 2Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.8896,False,Medium
+3001008,@ATT WiFi is so slow tonight I can't even load a webpage at home. What is happening?,Network & Connectivity,Device & Technical Support,0.7199,False,Low
+3000041,@Ask_Spectrum a $25 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9705,False,Low
+3000446,@TMobileHelp a $120 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9732,False,Low
+3001073,@sprintcare can't make or receive calls in my area. This has been going on for 2 weeks.,Network & Connectivity,Device & Technical Support,0.3366,True,Medium
+3002701,@sprintcare competitor is offering unlimited for $25 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3498,True,Low
+3000772,@Ask_Spectrum 5G shows on my device at home but speeds are slower than 5Mbps.,Network & Connectivity,Device & Technical Support,0.7628,False,Low
+3000705,@VerizonSupport WiFi is so slow tonight I can't even load a webpage at home. What is happening?,Network & Connectivity,Device & Technical Support,0.7199,False,Low
+3001040,@ATT can't load anything on LTE at home. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.8196,False,Low
+3002681,@TMobileHelp competitor is offering 200Mbps for $15 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3649,True,Low
+3000621,@Ask_Spectrum restarted the router twice in my area and still getting 1Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.8547,False,Medium
+3002997,@sprintcare competitor offered me 200Mbps unlimited for $75 less. Have a week to decide.,Cancellation & Retention,Billing & Payment,0.2825,True,Low
+3002912,@VerizonSupport I cancelled 10 days ago and just got another bill for $100. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8409,False,Medium
+3001830,@sprintcare you're billing me under the wrong name. Tried to fix this multiple times.,Account & Plan Management,Billing & Payment,0.8356,False,Medium
+3000966,@Ask_Spectrum I'm getting 8Mbps on a 500Mbps plan on my street. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.9411,False,Low
+3000322,@sprintcare a $40 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9751,False,Low
+3002598,@VerizonSupport this is my last warning. Fix the issue or I'm cancelling 4 lines on my account.,Cancellation & Retention,Account & Plan Management,0.897,False,Low
+3001054,@TMobileHelp can't make or receive calls at work. This has been going on for 3 weeks.,Network & Connectivity,Device & Technical Support,0.3983,True,Medium
+3002524,@sprintcare I switched 2 days ago and you're still charging me $40. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6332,False,Medium
+3002970,@VerizonSupport I switched 3 days ago and you're still charging me $30. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6146,False,Medium
+3001021,@Ask_Spectrum speed went from 1Gbps to 10Mbps after your last maintenance. What happened?,Network & Connectivity,Device & Technical Support,0.2734,True,Low
+3002282,@VerizonSupport the website won't let me update my payment method. Been trying for 3 weeks.,Account & Plan Management,Billing & Payment,0.6654,False,Medium
+3001896,@TMobileHelp can't find where to manage my data sharing settings in the new app.,Account & Plan Management,Device & Technical Support,0.8443,False,Low
+3002985,@Ask_Spectrum competitor is offering 500Mbps for $120 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3579,True,Low
+3000220,@sprintcare a $100 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9785,False,Low
+3002087,@sprintcare added 4 lines a week ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5467,False,Medium
+3000704,@TMobileHelp can't make or receive calls on my street. This has been going on for a month.,Network & Connectivity,Device & Technical Support,0.3758,True,Low
+3002815,@sprintcare competitor is offering 200Mbps for $150 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.391,True,Low
+3000519,@VerizonSupport being charged $120 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.6084,False,Low
+3001082,@TMobileHelp I have 4 bars of LTE at home but my data isn't working. Something is wrong.,Network & Connectivity,Device & Technical Support,0.3628,True,Low
+3000806,@VerizonSupport restarted the router 4 times in my area and still getting 2Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.8896,False,Medium
+3002383,@Ask_Spectrum porting my number in has been stuck in pending for 10 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3436,True,Medium
+3002780,@ATT this is my last warning. Fix the issue or I'm cancelling all my lines on my account.,Cancellation & Retention,Account & Plan Management,0.8065,False,Low
+3002768,@TMobileHelp just want a simple cancellation. Why does this have to be so difficult after several times tries?,Cancellation & Retention,Device & Technical Support,0.2907,True,Low
+3002261,@TMobileHelp you're billing me under the wrong name. Tried to fix this 5 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3001825,@Ask_Spectrum can't find where to manage my data sharing settings in the new app.,Account & Plan Management,Device & Technical Support,0.8443,False,Low
+3002870,@Ask_Spectrum competitor offered me 1Gbps unlimited for $120 less. Have a month to decide.,Cancellation & Retention,Billing & Payment,0.3764,True,Low
+3002951,@VerizonSupport I switched a month ago and you're still charging me $25. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6474,False,Medium
+3002240,@sprintcare the website won't let me update my payment method. Been trying for a month.,Account & Plan Management,Billing & Payment,0.748,False,Low
+3002859,@Ask_Spectrum competitor is offering 100Mbps for $15 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3076,True,Low
+3002645,@sprintcare I never signed a new contract but you're charging a $50 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5305,False,Low
+3002129,@VerizonSupport porting my number in has been stuck in pending for 2 weeks. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3929,True,Medium
+3000802,@sprintcare my upload speed is 5Mbps on a 500Mbps plan everywhere I go. Problem in my area?,Network & Connectivity,Account & Plan Management,0.7782,False,Low
+3001923,@TMobileHelp porting my number in has been stuck in pending for 3 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3818,True,Medium
+3000699,@VerizonSupport my upload speed is 8Mbps on a unlimited plan in my area. Problem in my area?,Network & Connectivity,Account & Plan Management,0.8442,False,Low
+3001014,@VerizonSupport WiFi is so slow tonight I can't even load a webpage on my street. What is happening?,Network & Connectivity,Device & Technical Support,0.781,False,Low
+3000257,@sprintcare being charged $75 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.5948,False,Low
+3001121,@TMobileHelp speed went from 500Mbps to 5Mbps after your last maintenance. What happened?,Network & Connectivity,Device & Technical Support,0.2839,True,Low
+3002479,@Ask_Spectrum I cancelled 2 weeks ago and just got another bill for $20. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8474,False,Medium
+3002502,@ATT I was promised no cancellation fee but now you're saying there is one of $25. Explain.,Cancellation & Retention,Billing & Payment,0.5367,False,Low
+3002833,@Ask_Spectrum competitor is offering 500Mbps for $75 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3461,True,Low
+3000868,@sprintcare speed went from 200Mbps to 1Mbps after your last maintenance. What happened?,Network & Connectivity,Billing & Payment,0.2672,True,Low
+3001059,@ATT can't load anything on LTE on my street. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.8218,False,Low
+3000219,@TMobileHelp being charged $20 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.614,False,Low
+3002708,@ATT just want a simple cancellation. Why does this have to be so difficult after several times tries?,Cancellation & Retention,Device & Technical Support,0.2907,True,Low
+3000732,@Ask_Spectrum my connection drops every 20 minutes in my area. I've restarted the modem several times.,Network & Connectivity,Device & Technical Support,0.4766,True,Low
+3000958,@sprintcare getting 10Mbps download speeds during peak hours on my street. Unacceptable for unlimited.,Network & Connectivity,Device & Technical Support,0.3205,True,Low
+3000976,@VerizonSupport my connection drops every 20 minutes everywhere I go. I've restarted the modem several times.,Network & Connectivity,Device & Technical Support,0.5751,False,Low
+3001024,@VerizonSupport 5G shows on my device at work but speeds are slower than 2Mbps.,Network & Connectivity,Device & Technical Support,0.7651,False,Low
+3002886,@sprintcare I never signed a new contract but you're charging a $25 early termination fee.,Cancellation & Retention,Account & Plan Management,0.4971,True,Low
+3001124,@Ask_Spectrum I'm paying for 100Mbps and consistently getting 2Mbps on my street. That is fraud.,Network & Connectivity,Device & Technical Support,0.2992,True,Low
+3002082,@ATT the website won't let me update my payment method. Been trying for 3 days.,Account & Plan Management,Billing & Payment,0.6979,False,Medium
+3001812,@ATT you cancelled one of my lines without my permission. I need it restored.,Account & Plan Management,Cancellation & Retention,0.6863,False,Low
+3002553,@VerizonSupport I never signed a new contract but you're charging a $75 early termination fee.,Cancellation & Retention,Account & Plan Management,0.517,False,Low
+3000329,@TMobileHelp a $20 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9807,False,Low
+3000296,@VerizonSupport I cancelled my service last month and you still charged me $15. Fix this now.,Billing & Payment,Cancellation & Retention,0.5142,False,Medium
+3000741,@Ask_Spectrum I'm getting 5Mbps on a 500Mbps plan everywhere I go. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.8885,False,Low
+3002476,@TMobileHelp I never signed a new contract but you're charging a $40 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5292,False,Low
+3002847,@sprintcare competitor offered me 100Mbps unlimited for $40 less. Have 2 days to decide.,Cancellation & Retention,Billing & Payment,0.3377,True,Medium
+3000666,@sprintcare I'm paying for 1Gbps and consistently getting 10Mbps on my street. That is fraud.,Network & Connectivity,Device & Technical Support,0.3023,True,Low
+3000299,@Ask_Spectrum a $120 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9732,False,Low
+3001190,@VerizonSupport restarted the router 5 times on my street and still getting 1Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.9062,False,Medium
+3001153,@VerizonSupport speed went from 100Mbps to 10Mbps after your last maintenance. What happened?,Network & Connectivity,Device & Technical Support,0.2648,True,Low
+3002477,@ATT competitor is offering 200Mbps for $20 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3698,True,Low
+3000973,@ATT my connection drops every 20 minutes on my street. I've restarted the modem 5 times.,Network & Connectivity,Device & Technical Support,0.667,False,Low
+3000331,@sprintcare being charged $120 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.6084,False,Low
+3000883,@VerizonSupport 5G shows on my device in my area but speeds are slower than 1Mbps.,Network & Connectivity,Device & Technical Support,0.625,False,Low
+3000682,@ATT 5G shows on my iPhone at home but speeds are slower than 1Mbps.,Network & Connectivity,Device & Technical Support,0.8683,False,Low
+3002558,@VerizonSupport I switched 2 weeks ago and you're still charging me $15. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6549,False,Medium
+3000631,@ATT my router keeps losing connection overnight everywhere I go. Have to restart it every morning.,Network & Connectivity,Device & Technical Support,0.6511,False,Medium
+3001183,@sprintcare 5G shows on my Android on my street but speeds are slower than 1Mbps.,Network & Connectivity,Device & Technical Support,0.5809,False,Low
+3002575,@Ask_Spectrum I cancelled 10 days ago and just got another bill for $15. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8128,False,Medium
+3002286,@Ask_Spectrum you're billing me under the wrong name. Tried to fix this 5 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3000813,@Ask_Spectrum my connection drops every 20 minutes at my house. I've restarted the modem twice.,Network & Connectivity,Device & Technical Support,0.5525,False,Low
+3001182,@VerizonSupport connection keeps timing out on my street every 6 hours. Router shows all green lights.,Network & Connectivity,Device & Technical Support,0.4876,True,Medium
+3001824,@sprintcare you cancelled one of my lines without my permission. I need it restored.,Account & Plan Management,Cancellation & Retention,0.6863,False,Low
+3000431,@ATT being charged $15 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.61,False,Low
+3001185,@Ask_Spectrum my connection drops every 20 minutes on my street. I've restarted the modem 4 times.,Network & Connectivity,Device & Technical Support,0.667,False,Low
+3002825,@sprintcare I never signed a new contract but you're charging a $150 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5419,False,Low
+3002971,@VerizonSupport competitor is offering 200Mbps for $75 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3668,True,Low
+3000996,@Ask_Spectrum I have 4 bars of LTE at work but my data isn't working. Something is wrong.,Network & Connectivity,Device & Technical Support,0.351,True,Low
+3002758,@Ask_Spectrum I switched 3 days ago and you're still charging me $120. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6174,False,Medium
+3000193,@ATT being charged $120 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.6084,False,Low
+3002550,@ATT this is my last warning. Fix the issue or I'm cancelling 4 lines on my account.,Cancellation & Retention,Account & Plan Management,0.897,False,Low
+3002761,@Ask_Spectrum I never signed a new contract but you're charging a $40 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5292,False,Low
+3000961,@ATT I'm getting 2Mbps on a 100Mbps plan at home. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.8932,False,Low
+3001147,@sprintcare speed went from 1Gbps to 8Mbps after your last maintenance. What happened?,Network & Connectivity,Device & Technical Support,0.2768,True,Low
+3002759,@ATT I was promised no cancellation fee but now you're saying there is one of $100. Explain.,Cancellation & Retention,Billing & Payment,0.544,False,Low
+3002468,@Ask_Spectrum I cancelled 4 days ago and just got another bill for $30. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8502,False,Medium
+3002571,@VerizonSupport I never signed a new contract but you're charging a $120 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5318,False,Low
+3000852,@VerizonSupport can't load anything on LTE in my area. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.7152,False,Low
+3002873,@ATT I never signed a new contract but you're charging a $25 early termination fee.,Cancellation & Retention,Account & Plan Management,0.4971,True,Low
+3002916,@ATT competitor offered me 1Gbps unlimited for $150 less. Have 3 weeks to decide.,Cancellation & Retention,Billing & Payment,0.3416,True,Medium
+3002919,@ATT competitor is offering 100Mbps for $100 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3369,True,Low
+3000624,@Ask_Spectrum I'm getting 10Mbps on a 500Mbps plan in my area. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.8719,False,Low
+3002153,@Ask_Spectrum porting my number in has been stuck in pending for a week. Is this normal?,Account & Plan Management,Cancellation & Retention,0.4016,True,Low
+3001139,@TMobileHelp can't make or receive calls on my street. This has been going on for 10 days.,Network & Connectivity,Device & Technical Support,0.4671,True,Medium
+3001117,@sprintcare my connection drops every 20 minutes at work. I've restarted the modem 3 times.,Network & Connectivity,Device & Technical Support,0.5721,False,Low
+3000807,@TMobileHelp my upload speed is 1Mbps on a unlimited plan on my street. Problem in my area?,Network & Connectivity,Account & Plan Management,0.894,False,Low
+3002400,@TMobileHelp I switched 10 days ago and you're still charging me $25. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6237,False,Medium
+3002393,@VerizonSupport porting my number in has been stuck in pending for 10 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3436,True,Medium
+3001803,@TMobileHelp you cancelled one of my lines without my permission. I need it restored.,Account & Plan Management,Cancellation & Retention,0.6863,False,Low
+3002770,@Ask_Spectrum just want a simple cancellation. Why does this have to be so difficult after multiple times tries?,Cancellation & Retention,Device & Technical Support,0.2788,True,Medium
+3002838,@VerizonSupport this is my last warning. Fix the issue or I'm cancelling all my lines on my account.,Cancellation & Retention,Account & Plan Management,0.8065,False,Low
+3002819,@TMobileHelp I cancelled 2 weeks ago and just got another bill for $150. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8502,False,Medium
+3002225,@Ask_Spectrum the website won't let me update my payment method. Been trying for 3 days.,Account & Plan Management,Billing & Payment,0.6979,False,Medium
+3002940,@sprintcare I switched a week ago and you're still charging me $20. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6562,False,Medium
+3001135,@ATT my upload speed is 10Mbps on a unlimited plan at my house. Problem in my area?,Network & Connectivity,Account & Plan Management,0.8413,False,Low
+3000904,@TMobileHelp my connection drops every 20 minutes at my house. I've restarted the modem 4 times.,Network & Connectivity,Device & Technical Support,0.5674,False,Low
+3000239,@ATT a $75 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9723,False,Low
+3000164,@Ask_Spectrum I cancelled my service last month and you still charged me $50. Fix this now.,Billing & Payment,Cancellation & Retention,0.4971,True,Medium
+3000463,@ATT I cancelled my service last month and you still charged me $120. Fix this now.,Billing & Payment,Cancellation & Retention,0.5104,False,Medium
+3002897,@sprintcare I cancelled 10 days ago and just got another bill for $25. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8415,False,Medium
+3002831,@Ask_Spectrum competitor is offering 1Gbps for $30 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3513,True,Low
+3000743,@ATT speed went from 100Mbps to 1Mbps after your last maintenance. What happened?,Network & Connectivity,Device & Technical Support,0.263,True,Low
+3000886,@sprintcare my upload speed is 5Mbps on a unlimited plan on my street. Problem in my area?,Network & Connectivity,Account & Plan Management,0.8963,False,Low
+3002673,@TMobileHelp I cancelled 4 days ago and just got another bill for $15. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8322,False,Medium
+3000938,@Ask_Spectrum I'm getting 1Mbps on a 1Gbps plan at home. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.8434,False,Low
+3002455,@sprintcare I never signed a new contract but you're charging a $100 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5519,False,Low
+3000823,@ATT my router keeps losing connection overnight at home. Have to restart it every morning.,Network & Connectivity,Device & Technical Support,0.6918,False,Medium
+3002805,@ATT competitor is offering 1Gbps for $120 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3475,True,Low
+3002191,@ATT porting my number in has been stuck in pending for 3 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3818,True,Medium
+3002986,@ATT competitor offered me 1Gbps unlimited for $25 less. Have 2 days to decide.,Cancellation & Retention,Billing & Payment,0.38,True,Medium
+3002337,@ATT porting my number in has been stuck in pending for 2 weeks. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3929,True,Medium
+3002961,@ATT I cancelled 10 days ago and just got another bill for $20. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8259,False,Medium
+3000616,@Ask_Spectrum can't load anything on LTE in my area. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.7152,False,Low
+3002543,@sprintcare this is my last warning. Fix the issue or I'm cancelling 2 lines on my account.,Cancellation & Retention,Account & Plan Management,0.897,False,Low
+3002896,@TMobileHelp I was promised no cancellation fee but now you're saying there is one of $100. Explain.,Cancellation & Retention,Billing & Payment,0.544,False,Low
+3002822,@VerizonSupport competitor is offering 500Mbps for $30 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3616,True,Low
+3002717,@VerizonSupport I was promised no cancellation fee but now you're saying there is one of $20. Explain.,Cancellation & Retention,Billing & Payment,0.5208,False,Low
+3001181,@sprintcare speed went from unlimited to 1Mbps after your last maintenance. What happened?,Network & Connectivity,Device & Technical Support,0.2348,True,Low
+3002851,@ATT I was promised no cancellation fee but now you're saying there is one of $40. Explain.,Cancellation & Retention,Billing & Payment,0.5438,False,Low
+3000936,@ATT speed went from unlimited to 8Mbps after your last maintenance. What happened?,Network & Connectivity,Device & Technical Support,0.2371,True,Low
+3002574,@ATT competitor is offering 100Mbps for $50 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3181,True,Low
+3001003,@sprintcare I have 4 bars of LTE at home but my data isn't working. Something is wrong.,Network & Connectivity,Device & Technical Support,0.3628,True,Low
+3001948,@VerizonSupport the website won't let me update my payment method. Been trying for 2 weeks.,Account & Plan Management,Billing & Payment,0.6654,False,Medium
+3000898,@Ask_Spectrum I'm getting 8Mbps on a 200Mbps plan at my house. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.8951,False,Low
+3002214,@sprintcare added all my lines 3 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5313,False,Medium
+3001081,@TMobileHelp my upload speed is 10Mbps on a 1Gbps plan everywhere I go. Problem in my area?,Network & Connectivity,Account & Plan Management,0.7452,False,Low
+3001113,@sprintcare 5G shows on my device everywhere I go but speeds are slower than 1Mbps.,Network & Connectivity,Device & Technical Support,0.6759,False,Low
+3002790,@VerizonSupport if I don't get a resolution today I am cancelling 4 lines on my account.,Cancellation & Retention,Account & Plan Management,0.9666,False,Low
+3000697,@TMobileHelp I have 4 bars of LTE on my street but my data isn't working. Something is wrong.,Network & Connectivity,Device & Technical Support,0.4124,True,Low
+3000900,@VerizonSupport I'm getting 1Mbps on a 1Gbps plan in my area. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.8447,False,Low
+3002903,@sprintcare competitor is offering 500Mbps for $150 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3707,True,Low
+3002750,@VerizonSupport I switched a week ago and you're still charging me $20. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6562,False,Medium
+3002713,@TMobileHelp if I don't get a resolution today I am cancelling all my lines on my account.,Cancellation & Retention,Account & Plan Management,0.9169,False,Low
+3002178,@ATT the website won't let me update my payment method. Been trying for 2 weeks.,Account & Plan Management,Billing & Payment,0.6654,False,Medium
+3002771,@VerizonSupport I never signed a new contract but you're charging a $100 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5519,False,Low
+3002852,@Ask_Spectrum competitor offered me 500Mbps unlimited for $20 less. Have a month to decide.,Cancellation & Retention,Billing & Payment,0.369,True,Low
+3000952,@sprintcare my upload speed is 10Mbps on a unlimited plan at home. Problem in my area?,Network & Connectivity,Account & Plan Management,0.8538,False,Low
+3000927,@VerizonSupport restarted the router twice on my street and still getting 1Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.8973,False,Medium
+3001981,@sprintcare the website won't let me update my payment method. Been trying for 3 weeks.,Account & Plan Management,Billing & Payment,0.6654,False,Medium
+3002704,@VerizonSupport competitor offered me unlimited unlimited for $75 less. Have 3 weeks to decide.,Cancellation & Retention,Billing & Payment,0.2998,True,Medium
+3002933,@Ask_Spectrum I cancelled 3 days ago and just got another bill for $50. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8439,False,Medium
+3001000,@VerizonSupport connection keeps timing out on my street every 2 hours. Router shows all green lights.,Network & Connectivity,Device & Technical Support,0.4876,True,Medium
+3002807,@sprintcare I switched 2 days ago and you're still charging me $120. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6174,False,Medium
+3002969,@Ask_Spectrum this is my last warning. Fix the issue or I'm cancelling 3 lines on my account.,Cancellation & Retention,Account & Plan Management,0.897,False,Low
+3000369,@sprintcare being charged $100 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.6247,False,Low
+3002606,@sprintcare please send me a written confirmation that my account has been cancelled.,Cancellation & Retention,Account & Plan Management,0.9024,False,Low
+3001080,@VerizonSupport my upload speed is 2Mbps on a 200Mbps plan at home. Problem in my area?,Network & Connectivity,Account & Plan Management,0.782,False,Low
+3002619,@ATT if I don't get a resolution today I am cancelling all my lines on my account.,Cancellation & Retention,Account & Plan Management,0.9169,False,Low
+3000861,@TMobileHelp getting 10Mbps download speeds during peak hours on my street. Unacceptable for 500Mbps.,Network & Connectivity,Device & Technical Support,0.3639,True,Low
+3002055,@sprintcare porting my number in has been stuck in pending for 10 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3436,True,Medium
+3001159,@Ask_Spectrum I have 4 bars of LTE at home but my data isn't working. Something is wrong.,Network & Connectivity,Device & Technical Support,0.3628,True,Low
+3002787,@ATT competitor offered me 1Gbps unlimited for $15 less. Have 2 days to decide.,Cancellation & Retention,Billing & Payment,0.322,True,Medium
+3001196,@VerizonSupport can't make or receive calls at my house. This has been going on for 2 weeks.,Network & Connectivity,Device & Technical Support,0.4008,True,Medium
+3000781,@VerizonSupport WiFi is so slow tonight I can't even load a webpage in my area. What is happening?,Network & Connectivity,Device & Technical Support,0.5651,False,Low
+3002934,@Ask_Spectrum this is my last warning. Fix the issue or I'm cancelling all my lines on my account.,Cancellation & Retention,Account & Plan Management,0.8065,False,Low
+3002298,@ATT added 4 lines 5 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.545,False,Medium
+3002207,@sprintcare you're billing me under the wrong name. Tried to fix this 3 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3000984,@VerizonSupport 5G shows on my Samsung in my area but speeds are slower than 10Mbps.,Network & Connectivity,Device & Technical Support,0.3636,True,Low
+3000940,@sprintcare my upload speed is 2Mbps on a 100Mbps plan at my house. Problem in my area?,Network & Connectivity,Account & Plan Management,0.7915,False,Low
+3000771,@VerizonSupport my connection drops every 20 minutes on my street. I've restarted the modem 5 times.,Network & Connectivity,Device & Technical Support,0.667,False,Low
+3002547,@sprintcare I was promised no cancellation fee but now you're saying there is one of $50. Explain.,Cancellation & Retention,Billing & Payment,0.5323,False,Low
+3002824,@Ask_Spectrum I cancelled 3 days ago and just got another bill for $40. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8541,False,Medium
+3001053,@sprintcare can't make or receive calls everywhere I go. This has been going on for 2 days.,Network & Connectivity,Device & Technical Support,0.3704,True,Medium
+3001064,@sprintcare my connection drops every 20 minutes at work. I've restarted the modem 4 times.,Network & Connectivity,Device & Technical Support,0.5721,False,Low
+3001809,@sprintcare can't find where to manage my data sharing settings in the new app.,Account & Plan Management,Device & Technical Support,0.8443,False,Low
+3002624,@TMobileHelp want to downgrade to a cheaper plan instead of cancelling. What are my options?,Cancellation & Retention,Account & Plan Management,0.7064,False,Low
+3002333,@VerizonSupport you're billing me under the wrong name. Tried to fix this 4 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3002808,@sprintcare I switched 2 weeks ago and you're still charging me $100. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6736,False,Medium
+3001814,@VerizonSupport the promo you offered me online won't apply when I try to check out.,Account & Plan Management,Billing & Payment,0.2846,True,Low
+3002499,@Ask_Spectrum I was promised no cancellation fee but now you're saying there is one of $30. Explain.,Cancellation & Retention,Billing & Payment,0.55,False,Low
+3001945,@Ask_Spectrum added 4 lines 4 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.545,False,Medium
+3000964,@sprintcare can't load anything on LTE at work. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.8019,False,Low
+3000197,@VerizonSupport being charged $40 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.6039,False,Low
+3001086,@VerizonSupport I'm getting 1Mbps on a 1Gbps plan on my street. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.9056,False,Low
+3000287,@Ask_Spectrum being charged $120 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.6084,False,Low
+3002874,@ATT I cancelled 3 days ago and just got another bill for $50. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8439,False,Medium
+3002816,@ATT competitor is offering 100Mbps for $20 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.311,True,Low
+3002105,@ATT porting my number in has been stuck in pending for 5 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3818,True,Medium
+3002147,@TMobileHelp porting my number in has been stuck in pending for a week. Is this normal?,Account & Plan Management,Cancellation & Retention,0.4016,True,Low
+3002447,@VerizonSupport I switched 3 weeks ago and you're still charging me $100. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6736,False,Medium
+3002177,@TMobileHelp you're billing me under the wrong name. Tried to fix this multiple times.,Account & Plan Management,Billing & Payment,0.8356,False,Medium
+3000997,@VerizonSupport 5G shows on my iPhone at work but speeds are slower than 5Mbps.,Network & Connectivity,Device & Technical Support,0.8851,False,Low
+3001806,@VerizonSupport added 4 lines 2 weeks ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5568,False,Medium
+3001892,@Ask_Spectrum porting my number in has been stuck in pending for 2 weeks. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3929,True,Medium
+3002577,@Ask_Spectrum competitor offered me 500Mbps unlimited for $25 less. Have a month to decide.,Cancellation & Retention,Billing & Payment,0.4351,True,Low
+3002810,@TMobileHelp I was promised no cancellation fee but now you're saying there is one of $30. Explain.,Cancellation & Retention,Billing & Payment,0.55,False,Low
+3002855,@ATT I was promised no cancellation fee but now you're saying there is one of $75. Explain.,Cancellation & Retention,Billing & Payment,0.5141,False,Low
+3000842,@ATT I'm getting 5Mbps on a 100Mbps plan at home. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.869,False,Low
+3001889,@VerizonSupport can't find where to manage my data sharing settings in the new app.,Account & Plan Management,Device & Technical Support,0.8443,False,Low
+3002599,@VerizonSupport I was promised no cancellation fee but now you're saying there is one of $120. Explain.,Cancellation & Retention,Billing & Payment,0.5151,False,Low
+3002372,@sprintcare added 3 lines 4 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.545,False,Medium
+3000651,@Ask_Spectrum I'm getting 1Mbps on a 200Mbps plan everywhere I go. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.8589,False,Low
+3002944,@ATT competitor is offering unlimited for $75 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3055,True,Low
+3002812,@VerizonSupport I cancelled 2 weeks ago and just got another bill for $100. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8615,False,Medium
+3002648,@ATT I switched 2 days ago and you're still charging me $40. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6332,False,Medium
+3000914,@VerizonSupport WiFi is so slow tonight I can't even load a webpage everywhere I go. What is happening?,Network & Connectivity,Device & Technical Support,0.6682,False,Low
+3002863,@ATT I switched 2 weeks ago and you're still charging me $40. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.667,False,Medium
+3000562,@VerizonSupport I cancelled my service last month and you still charged me $25. Fix this now.,Billing & Payment,Cancellation & Retention,0.4901,True,Medium
+3000963,@TMobileHelp I'm getting 8Mbps on a unlimited plan at work. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.9481,False,Low
+3002403,@VerizonSupport if I don't get a resolution today I am cancelling 3 lines on my account.,Cancellation & Retention,Account & Plan Management,0.9666,False,Low
+3002588,@TMobileHelp I never signed a new contract but you're charging a $25 early termination fee.,Cancellation & Retention,Account & Plan Management,0.4971,True,Low
+3000857,@ATT my upload speed is 5Mbps on a 1Gbps plan at home. Problem in my area?,Network & Connectivity,Account & Plan Management,0.7483,False,Low
+3002830,@TMobileHelp if I don't get a resolution today I am cancelling 3 lines on my account.,Cancellation & Retention,Account & Plan Management,0.9666,False,Low
+3002330,@Ask_Spectrum the website won't let me update my payment method. Been trying for a week.,Account & Plan Management,Billing & Payment,0.6542,False,Low
+3002760,@VerizonSupport competitor is offering unlimited for $75 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3055,True,Low
+3001971,@TMobileHelp you're billing me under the wrong name. Tried to fix this several times.,Account & Plan Management,Billing & Payment,0.8255,False,Low
+3000877,@VerizonSupport hotspot is completely unusable on my street right now. Speed is basically 0.,Network & Connectivity,Device & Technical Support,0.3948,True,Low
+3002289,@VerizonSupport you're billing me under the wrong name. Tried to fix this 5 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3002515,@Ask_Spectrum please send me a written confirmation that my account has been cancelled.,Cancellation & Retention,Account & Plan Management,0.9024,False,Low
+3002749,@ATT I never signed a new contract but you're charging a $30 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5304,False,Low
+3001853,@sprintcare added 3 lines 2 weeks ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5568,False,Medium
+3001119,@TMobileHelp hotspot is completely unusable on my street right now. Speed is basically 0.,Network & Connectivity,Device & Technical Support,0.3948,True,Low
+3002313,@VerizonSupport the website won't let me update my payment method. Been trying for 10 days.,Account & Plan Management,Billing & Payment,0.6231,False,Medium
+3002356,@ATT the website won't let me update my payment method. Been trying for 2 days.,Account & Plan Management,Billing & Payment,0.6979,False,Medium
+3001026,@sprintcare restarted the router multiple times at my house and still getting 8Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.9031,False,Medium
+3001051,@TMobileHelp my entire building lost service 2 hours ago on my street. Are you aware of this?,Network & Connectivity,Device & Technical Support,0.296,True,High
+3000944,@sprintcare my entire building lost service since this morning ago on my street. Are you aware of this?,Network & Connectivity,Device & Technical Support,0.258,True,Medium
+3000614,@TMobileHelp WiFi is so slow tonight I can't even load a webpage on my street. What is happening?,Network & Connectivity,Device & Technical Support,0.781,False,Low
+3000622,@TMobileHelp speed went from 500Mbps to 2Mbps after your last maintenance. What happened?,Network & Connectivity,Device & Technical Support,0.2763,True,Low
+3000922,@Ask_Spectrum I'm paying for 200Mbps and consistently getting 8Mbps at my house. That is fraud.,Network & Connectivity,Billing & Payment,0.2532,True,Low
+3002828,@Ask_Spectrum this is my last warning. Fix the issue or I'm cancelling 2 lines on my account.,Cancellation & Retention,Account & Plan Management,0.897,False,Low
+3000695,@sprintcare hotspot is completely unusable on my street right now. Speed is basically 0.,Network & Connectivity,Device & Technical Support,0.3948,True,Low
+3002482,@TMobileHelp competitor offered me 100Mbps unlimited for $120 less. Have 2 days to decide.,Cancellation & Retention,Billing & Payment,0.317,True,Medium
+3001909,@ATT added all my lines 5 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5313,False,Medium
+3000780,@VerizonSupport restarted the router twice everywhere I go and still getting 5Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.8873,False,Medium
+3000577,@sprintcare being charged $20 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.614,False,Low
+3002131,@TMobileHelp you're billing me under the wrong name. Tried to fix this twice.,Account & Plan Management,Billing & Payment,0.8698,False,Low
+3001168,@Ask_Spectrum can't make or receive calls at my house. This has been going on for 3 days.,Network & Connectivity,Device & Technical Support,0.398,True,Medium
+3001070,@ATT my upload speed is 5Mbps on a unlimited plan on my street. Problem in my area?,Network & Connectivity,Account & Plan Management,0.8963,False,Low
+3000645,@VerizonSupport I'm getting 2Mbps on a 500Mbps plan at work. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.9342,False,Low
+3002848,@Ask_Spectrum I switched 3 days ago and you're still charging me $75. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.5979,False,Medium
+3002723,@ATT I cancelled 2 weeks ago and just got another bill for $30. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8519,False,Medium
+3000282,@VerizonSupport I cancelled my service last month and you still charged me $20. Fix this now.,Billing & Payment,Cancellation & Retention,0.4894,True,Medium
+3000928,@Ask_Spectrum speed went from 100Mbps to 1Mbps after your last maintenance. What happened?,Network & Connectivity,Device & Technical Support,0.263,True,Low
+3000876,@TMobileHelp 5G shows on my Samsung at work but speeds are slower than 1Mbps.,Network & Connectivity,Device & Technical Support,0.4744,True,Low
+3002834,@sprintcare competitor is offering 1Gbps for $30 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3513,True,Low
+3002593,@ATT I never signed a new contract but you're charging a $20 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5683,False,Low
+3000968,@TMobileHelp my upload speed is 1Mbps on a 500Mbps plan at home. Problem in my area?,Network & Connectivity,Account & Plan Management,0.7743,False,Low
+3002573,@Ask_Spectrum I switched a week ago and you're still charging me $50. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6352,False,Medium
+3002510,@VerizonSupport this is my last warning. Fix the issue or I'm cancelling 3 lines on my account.,Cancellation & Retention,Account & Plan Management,0.897,False,Low
+3001951,@VerizonSupport added 4 lines 10 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5471,False,Medium
+3001031,@Ask_Spectrum WiFi is so slow tonight I can't even load a webpage in my area. What is happening?,Network & Connectivity,Device & Technical Support,0.5651,False,Low
+3000686,@sprintcare 5G shows on my device at work but speeds are slower than 8Mbps.,Network & Connectivity,Device & Technical Support,0.7651,False,Low
+3000775,@VerizonSupport my router keeps losing connection overnight in my area. Have to restart it every morning.,Network & Connectivity,Device & Technical Support,0.5494,False,Medium
+3002795,@VerizonSupport I cancelled 4 days ago and just got another bill for $40. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8541,False,Medium
+3000907,@ATT my upload speed is 2Mbps on a 100Mbps plan at work. Problem in my area?,Network & Connectivity,Account & Plan Management,0.8233,False,Low
+3002809,@ATT I never signed a new contract but you're charging a $50 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5305,False,Low
+3000822,@Ask_Spectrum speed went from 1Gbps to 8Mbps after your last maintenance. What happened?,Network & Connectivity,Device & Technical Support,0.2768,True,Low
+3002658,@VerizonSupport I cancelled 10 days ago and just got another bill for $25. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8415,False,Medium
+3000848,@TMobileHelp restarted the router several times on my street and still getting 8Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.9223,False,Medium
+3002964,@TMobileHelp I cancelled 10 days ago and just got another bill for $150. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8297,False,Medium
+3000920,@sprintcare my router keeps losing connection overnight on my street. Have to restart it every morning.,Network & Connectivity,Device & Technical Support,0.7462,False,Medium
+3002562,@ATT I switched a month ago and you're still charging me $15. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.665,False,Medium
+3002791,@ATT competitor offered me 500Mbps unlimited for $75 less. Have 3 weeks to decide.,Cancellation & Retention,Billing & Payment,0.3286,True,Medium
+3000582,@ATT a $100 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9785,False,Low
+3002042,@VerizonSupport the website won't let me update my payment method. Been trying for 2 days.,Account & Plan Management,Billing & Payment,0.6979,False,Medium
+3000452,@ATT being charged $40 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.6039,False,Low
+3002410,@ATT if I don't get a resolution today I am cancelling 2 lines on my account.,Cancellation & Retention,Account & Plan Management,0.9666,False,Low
+3000117,@VerizonSupport I cancelled my service last month and you still charged me $120. Fix this now.,Billing & Payment,Cancellation & Retention,0.5104,False,Medium
+3002982,@VerizonSupport I switched a week ago and you're still charging me $120. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6402,False,Medium
+3000672,@TMobileHelp 5G shows on my Samsung at work but speeds are slower than 10Mbps.,Network & Connectivity,Device & Technical Support,0.4851,True,Low
+3002483,@ATT want to downgrade to a cheaper plan instead of cancelling. What are my options?,Cancellation & Retention,Account & Plan Management,0.7064,False,Low
+3001864,@Ask_Spectrum you're billing me under the wrong name. Tried to fix this twice.,Account & Plan Management,Billing & Payment,0.8698,False,Low
+3000144,@TMobileHelp a $15 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9765,False,Low
+3000608,@ATT WiFi is so slow tonight I can't even load a webpage at my house. What is happening?,Network & Connectivity,Device & Technical Support,0.6959,False,Low
+3000358,@Ask_Spectrum being charged $100 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.6247,False,Low
+3002664,@TMobileHelp I switched 10 days ago and you're still charging me $15. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6401,False,Medium
+3001843,@Ask_Spectrum the website won't let me update my payment method. Been trying for 2 weeks.,Account & Plan Management,Billing & Payment,0.6654,False,Medium
+3001095,@sprintcare I'm getting 10Mbps on a unlimited plan at home. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.9087,False,Low
+3002602,@Ask_Spectrum I was promised no cancellation fee but now you're saying there is one of $40. Explain.,Cancellation & Retention,Billing & Payment,0.5438,False,Low
+3001965,@VerizonSupport the website won't let me update my payment method. Been trying for a month.,Account & Plan Management,Billing & Payment,0.748,False,Low
+3000530,@Ask_Spectrum being charged $150 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.6151,False,Low
+3000829,@sprintcare I'm getting 10Mbps on a 500Mbps plan everywhere I go. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.8875,False,Low
+3001158,@ATT my connection drops every 20 minutes on my street. I've restarted the modem twice.,Network & Connectivity,Device & Technical Support,0.6526,False,Low
+3000435,@TMobileHelp being charged $25 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.5716,False,Low
+3002050,@TMobileHelp added 4 lines 5 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.545,False,Medium
+3002976,@sprintcare I cancelled 4 days ago and just got another bill for $20. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8459,False,Medium
+3000970,@Ask_Spectrum my connection drops every 20 minutes everywhere I go. I've restarted the modem 3 times.,Network & Connectivity,Device & Technical Support,0.5644,False,Low
+3002438,@TMobileHelp if I don't get a resolution today I am cancelling 2 lines on my account.,Cancellation & Retention,Account & Plan Management,0.9666,False,Low
+3002546,@Ask_Spectrum porting my number out tomorrow. Please make sure my account is ready for that.,Cancellation & Retention,Account & Plan Management,0.8848,False,Low
+3002586,@Ask_Spectrum if I don't get a resolution today I am cancelling 2 lines on my account.,Cancellation & Retention,Account & Plan Management,0.9666,False,Low
+3002996,@VerizonSupport I cancelled 5 days ago and just got another bill for $75. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8296,False,Medium
+3002688,@ATT competitor offered me 100Mbps unlimited for $150 less. Have a month to decide.,Cancellation & Retention,Billing & Payment,0.3655,True,Low
+3002169,@sprintcare the website won't let me update my payment method. Been trying for 2 days.,Account & Plan Management,Billing & Payment,0.6979,False,Medium
+3001172,@TMobileHelp I'm getting 10Mbps on a 200Mbps plan at work. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.8827,False,Low
+3000655,@sprintcare WiFi is so slow tonight I can't even load a webpage at work. What is happening?,Network & Connectivity,Device & Technical Support,0.6867,False,Low
+3002706,@TMobileHelp I was promised no cancellation fee but now you're saying there is one of $25. Explain.,Cancellation & Retention,Billing & Payment,0.5367,False,Low
+3000768,@sprintcare my connection drops every 20 minutes at my house. I've restarted the modem 5 times.,Network & Connectivity,Device & Technical Support,0.5674,False,Low
+3002481,@ATT I cancelled 3 days ago and just got another bill for $30. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8502,False,Medium
+3001161,@VerizonSupport signal drops every time I'm on my street. This is terrible.,Network & Connectivity,Device & Technical Support,0.2979,True,Medium
+3000905,@ATT my router keeps losing connection overnight at work. Have to restart it every morning.,Network & Connectivity,Device & Technical Support,0.6724,False,Medium
+3000629,@Ask_Spectrum can't load anything on LTE at work. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.8019,False,Low
+3000618,@Ask_Spectrum can't load anything on LTE at my house. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.7834,False,Low
+3002274,@sprintcare you're billing me under the wrong name. Tried to fix this several times.,Account & Plan Management,Billing & Payment,0.8255,False,Low
+3002917,@ATT competitor offered me 200Mbps unlimited for $30 less. Have a month to decide.,Cancellation & Retention,Billing & Payment,0.4144,True,Low
+3002666,@VerizonSupport just want a simple cancellation. Why does this have to be so difficult after several times tries?,Cancellation & Retention,Device & Technical Support,0.2907,True,Low
+3002359,@sprintcare added 2 lines 2 weeks ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5568,False,Medium
+3002559,@sprintcare this is my last warning. Fix the issue or I'm cancelling 4 lines on my account.,Cancellation & Retention,Account & Plan Management,0.897,False,Low
+3002783,@TMobileHelp competitor offered me 100Mbps unlimited for $120 less. Have a week to decide.,Cancellation & Retention,Billing & Payment,0.2408,True,Low
+3000919,@VerizonSupport my connection drops every 20 minutes at home. I've restarted the modem 3 times.,Network & Connectivity,Device & Technical Support,0.5983,False,Low
+3000634,@sprintcare I'm getting 5Mbps on a 100Mbps plan at work. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.9053,False,Low
+3002720,@TMobileHelp I switched 2 days ago and you're still charging me $75. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.5979,False,Medium
+3002984,@sprintcare competitor is offering unlimited for $40 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3304,True,Low
+3002269,@ATT you're billing me under the wrong name. Tried to fix this multiple times.,Account & Plan Management,Billing & Payment,0.8356,False,Medium
+3002217,@VerizonSupport you're billing me under the wrong name. Tried to fix this twice.,Account & Plan Management,Billing & Payment,0.8698,False,Low
+3000831,@VerizonSupport 5G shows on my Android in my area but speeds are slower than 1Mbps.,Network & Connectivity,Device & Technical Support,0.4353,True,Low
+3002537,@Ask_Spectrum I cancelled 2 weeks ago and just got another bill for $120. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8495,False,Medium
+3001122,@Ask_Spectrum I'm getting 10Mbps on a 100Mbps plan on my street. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.9213,False,Low
+3002234,@Ask_Spectrum you're billing me under the wrong name. Tried to fix this 4 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3001052,@TMobileHelp data speeds drop to zero every evening on my street. Been happening for a month.,Network & Connectivity,Device & Technical Support,0.2461,True,Low
+3000674,@TMobileHelp my router keeps losing connection overnight at home. Have to restart it every morning.,Network & Connectivity,Device & Technical Support,0.6918,False,Medium
+3001895,@ATT you're billing me under the wrong name. Tried to fix this 4 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3002905,@ATT I cancelled 10 days ago and just got another bill for $120. Stop charging me.,Cancellation & Retention,Billing & Payment,0.828,False,Medium
+3000653,@VerizonSupport connection keeps timing out on my street every since this morning. Router shows all green lights.,Network & Connectivity,Device & Technical Support,0.4451,True,Medium
+3000559,@VerizonSupport a $20 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9807,False,Low
+3001009,@VerizonSupport can't load anything on LTE at work. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.8019,False,Low
+3002423,@VerizonSupport I never signed a new contract but you're charging a $40 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5292,False,Low
+3002865,@ATT competitor offered me 1Gbps unlimited for $150 less. Have 2 days to decide.,Cancellation & Retention,Billing & Payment,0.3504,True,Medium
+3002505,@sprintcare competitor offered me 100Mbps unlimited for $15 less. Have 2 weeks to decide.,Cancellation & Retention,Billing & Payment,0.2948,True,Medium
+3002893,@ATT I switched 3 days ago and you're still charging me $150. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6302,False,Medium
+3002978,@TMobileHelp competitor offered me 200Mbps unlimited for $120 less. Have a month to decide.,Cancellation & Retention,Billing & Payment,0.4121,True,Low
+3000101,@TMobileHelp I cancelled my service last month and you still charged me $120. Fix this now.,Billing & Payment,Cancellation & Retention,0.5104,False,Medium
+3000750,@VerizonSupport 3 bars of signal on my street but calls drop every time. Been 2 weeks now.,Network & Connectivity,Device & Technical Support,0.321,True,Medium
+3002844,@VerizonSupport I cancelled a week ago and just got another bill for $40. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8128,False,Low
+3002832,@TMobileHelp I was promised no cancellation fee but now you're saying there is one of $120. Explain.,Cancellation & Retention,Billing & Payment,0.5151,False,Low
+3002272,@VerizonSupport you're billing me under the wrong name. Tried to fix this multiple times.,Account & Plan Management,Billing & Payment,0.8356,False,Medium
+3002743,@VerizonSupport I switched a week ago and you're still charging me $40. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6559,False,Medium
+3002925,@ATT I was promised no cancellation fee but now you're saying there is one of $50. Explain.,Cancellation & Retention,Billing & Payment,0.5323,False,Low
+3002091,@ATT you're billing me under the wrong name. Tried to fix this 3 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3000878,@Ask_Spectrum my router keeps losing connection overnight at home. Have to restart it every morning.,Network & Connectivity,Device & Technical Support,0.6918,False,Medium
+3000888,@sprintcare can't load anything on LTE on my street. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.8218,False,Low
+3002509,@sprintcare just want a simple cancellation. Why does this have to be so difficult after multiple times tries?,Cancellation & Retention,Device & Technical Support,0.2788,True,Medium
+3002988,@TMobileHelp I switched 2 days ago and you're still charging me $20. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.634,False,Medium
+3001836,@Ask_Spectrum porting my number in has been stuck in pending for 5 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3818,True,Medium
+3002326,@VerizonSupport added 4 lines 4 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.545,False,Medium
+3002675,@VerizonSupport I cancelled 4 days ago and just got another bill for $20. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8459,False,Medium
+3000736,@ATT speed went from unlimited to 2Mbps after your last maintenance. What happened?,Network & Connectivity,Device & Technical Support,0.2371,True,Low
+3001115,@ATT restarted the router 4 times on my street and still getting 8Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.9186,False,Medium
+3002568,@sprintcare if I don't get a resolution today I am cancelling 2 lines on my account.,Cancellation & Retention,Account & Plan Management,0.9666,False,Low
+3001184,@VerizonSupport my upload speed is 2Mbps on a 100Mbps plan in my area. Problem in my area?,Network & Connectivity,Account & Plan Management,0.7653,False,Low
+3002472,@TMobileHelp competitor offered me 200Mbps unlimited for $75 less. Have a week to decide.,Cancellation & Retention,Billing & Payment,0.2825,True,Low
+3000925,@sprintcare I'm getting 8Mbps on a 200Mbps plan at work. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.9081,False,Low
+3000650,@VerizonSupport WiFi is so slow tonight I can't even load a webpage at work. What is happening?,Network & Connectivity,Device & Technical Support,0.6867,False,Low
+3002518,@sprintcare porting my number out tomorrow. Please make sure my account is ready for that.,Cancellation & Retention,Account & Plan Management,0.8848,False,Low
+3000763,@ATT I have 4 bars of LTE on my street but my data isn't working. Something is wrong.,Network & Connectivity,Device & Technical Support,0.4124,True,Low
+3002679,@Ask_Spectrum competitor offered me 1Gbps unlimited for $50 less. Have 3 days to decide.,Cancellation & Retention,Billing & Payment,0.3362,True,Medium
+3002862,@ATT if I don't get a resolution today I am cancelling 4 lines on my account.,Cancellation & Retention,Account & Plan Management,0.9666,False,Low
+3002133,@sprintcare added 3 lines 3 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.545,False,Medium
+3002600,@ATT competitor offered me unlimited unlimited for $40 less. Have a week to decide.,Cancellation & Retention,Account & Plan Management,0.2637,True,Low
+3002060,@Ask_Spectrum the website won't let me update my payment method. Been trying for 3 weeks.,Account & Plan Management,Billing & Payment,0.6654,False,Medium
+3001918,@Ask_Spectrum the website won't let me update my payment method. Been trying for 10 days.,Account & Plan Management,Billing & Payment,0.6231,False,Medium
+3000846,@Ask_Spectrum my upload speed is 5Mbps on a 500Mbps plan in my area. Problem in my area?,Network & Connectivity,Account & Plan Management,0.74,False,Low
+3001157,@TMobileHelp can't load anything on LTE at my house. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.7834,False,Low
+3002392,@sprintcare you're billing me under the wrong name. Tried to fix this 4 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3000656,@TMobileHelp my connection drops every 20 minutes at my house. I've restarted the modem multiple times.,Network & Connectivity,Device & Technical Support,0.5837,False,Medium
+3000333,@VerizonSupport being charged $150 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.6151,False,Low
+3000612,@sprintcare signal drops every time I'm on my street. This is terrible.,Network & Connectivity,Device & Technical Support,0.2979,True,Medium
+3002798,@Ask_Spectrum I switched a month ago and you're still charging me $40. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6763,False,Medium
+3001019,@VerizonSupport speed went from unlimited to 8Mbps after your last maintenance. What happened?,Network & Connectivity,Device & Technical Support,0.2371,True,Low
+3001111,@ATT speed went from 100Mbps to 10Mbps after your last maintenance. What happened?,Network & Connectivity,Device & Technical Support,0.2648,True,Low
+3001314,@ATT Android shows LTE but no data passes through at all in my area.,Device & Technical Support,Network & Connectivity,0.4103,True,Low
+3002478,@TMobileHelp please send me a written confirmation that my account has been cancelled.,Cancellation & Retention,Account & Plan Management,0.9024,False,Low
+3002204,@Ask_Spectrum added 4 lines 2 weeks ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5568,False,Medium
+3000681,@TMobileHelp can't make or receive calls at work. This has been going on for 3 days.,Network & Connectivity,Device & Technical Support,0.3969,True,Medium
+3002315,@Ask_Spectrum added all my lines 10 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5357,False,Medium
+3000021,@Ask_Spectrum a $30 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9768,False,Low
+3002304,@TMobileHelp the website won't let me update my payment method. Been trying for a month.,Account & Plan Management,Billing & Payment,0.748,False,Low
+3002774,@TMobileHelp I cancelled 10 days ago and just got another bill for $50. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8246,False,Medium
+3000860,@Ask_Spectrum my upload speed is 5Mbps on a 1Gbps plan at my house. Problem in my area?,Network & Connectivity,Account & Plan Management,0.7326,False,Low
+3000812,@ATT speed went from 200Mbps to 10Mbps after your last maintenance. What happened?,Network & Connectivity,Billing & Payment,0.2653,True,Low
+3001366,@VerizonSupport Android shows LTE but no data passes through at all in my area.,Device & Technical Support,Network & Connectivity,0.4103,True,Low
+3000734,@sprintcare 5G shows on my device at work but speeds are slower than 1Mbps.,Network & Connectivity,Device & Technical Support,0.7244,False,Low
+3002276,@TMobileHelp added 4 lines 2 weeks ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5568,False,Medium
+3002621,@Ask_Spectrum competitor is offering 500Mbps for $40 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3765,True,Low
+3002788,@sprintcare this is my last warning. Fix the issue or I'm cancelling all my lines on my account.,Cancellation & Retention,Account & Plan Management,0.8065,False,Low
+3002417,@VerizonSupport competitor offered me 500Mbps unlimited for $15 less. Have 2 weeks to decide.,Cancellation & Retention,Billing & Payment,0.3219,True,Medium
+3002922,@ATT I switched 3 weeks ago and you're still charging me $20. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6666,False,Medium
+3001967,@ATT added 2 lines 2 weeks ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5568,False,Medium
+3001007,@sprintcare can't load anything on LTE at my house. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.7834,False,Low
+3000419,@sprintcare I cancelled my service last month and you still charged me $40. Fix this now.,Billing & Payment,Cancellation & Retention,0.4861,True,Medium
+3001379,@Ask_Spectrum Wi-Fi calling drops every single call in my area. Regular calls are fine.,Device & Technical Support,Network & Connectivity,0.4083,True,Low
+3002689,@sprintcare I switched 10 days ago and you're still charging me $20. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6521,False,Medium
+3000619,@ATT 5G shows on my phone on my street but speeds are slower than 10Mbps.,Network & Connectivity,Device & Technical Support,0.9416,False,Low
+3002763,@TMobileHelp competitor offered me 100Mbps unlimited for $75 less. Have 10 days to decide.,Cancellation & Retention,Billing & Payment,0.2826,True,Medium
+3002380,@sprintcare added all my lines 2 weeks ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.542,False,Medium
+3002545,@Ask_Spectrum just want a simple cancellation. Why does this have to be so difficult after several times tries?,Cancellation & Retention,Device & Technical Support,0.2907,True,Low
+3001925,@sprintcare porting my number in has been stuck in pending for 3 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3818,True,Medium
+3002226,@Ask_Spectrum you're billing me under the wrong name. Tried to fix this 3 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3002605,@ATT this is my last warning. Fix the issue or I'm cancelling 2 lines on my account.,Cancellation & Retention,Account & Plan Management,0.897,False,Low
+3002030,@ATT can't find where to manage my data sharing settings in the new app.,Account & Plan Management,Device & Technical Support,0.8443,False,Low
+3000836,@ATT I'm getting 5Mbps on a 1Gbps plan on my street. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.9053,False,Low
+3002542,@TMobileHelp this is my last warning. Fix the issue or I'm cancelling 3 lines on my account.,Cancellation & Retention,Account & Plan Management,0.897,False,Low
+3000929,@sprintcare getting 2Mbps download speeds during peak hours on my street. Unacceptable for 500Mbps.,Network & Connectivity,Device & Technical Support,0.3731,True,Low
+3002841,@ATT I never signed a new contract but you're charging a $120 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5318,False,Low
+3000272,@ATT a $20 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9807,False,Low
+3001030,@ATT can't load anything on LTE at my house. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.7834,False,Low
+3002987,@Ask_Spectrum if I don't get a resolution today I am cancelling 3 lines on my account.,Cancellation & Retention,Account & Plan Management,0.9666,False,Low
+3001776,@VerizonSupport Wi-Fi calling drops every single call in my area. Regular calls are fine.,Device & Technical Support,Network & Connectivity,0.4083,True,Low
+3002108,@TMobileHelp added 3 lines 10 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5471,False,Medium
+3002277,@sprintcare you're billing me under the wrong name. Tried to fix this 5 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3002264,@Ask_Spectrum porting my number in has been stuck in pending for 3 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3818,True,Medium
+3000774,@VerizonSupport I'm getting 1Mbps on a 100Mbps plan at work. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.9046,False,Low
+3000724,@VerizonSupport I'm getting 5Mbps on a 1Gbps plan at home. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.8444,False,Low
+3002823,@sprintcare competitor is offering unlimited for $20 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.301,True,Low
+3000527,@VerizonSupport a $15 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9765,False,Low
+3000755,@sprintcare my upload speed is 8Mbps on a 100Mbps plan on my street. Problem in my area?,Network & Connectivity,Account & Plan Management,0.8683,False,Low
+3000761,@Ask_Spectrum WiFi is so slow tonight I can't even load a webpage on my street. What is happening?,Network & Connectivity,Device & Technical Support,0.781,False,Low
+3002523,@sprintcare if I don't get a resolution today I am cancelling 4 lines on my account.,Cancellation & Retention,Account & Plan Management,0.9666,False,Low
+3002397,@ATT the website won't let me update my payment method. Been trying for a month.,Account & Plan Management,Billing & Payment,0.748,False,Low
+3000520,@sprintcare a $25 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9705,False,Low
+3000809,@ATT I'm getting 2Mbps on a 200Mbps plan on my street. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.9219,False,Low
+3001132,@VerizonSupport can't load anything on LTE on my street. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.8218,False,Low
+3002089,@ATT the promo you offered me online won't apply when I try to check out.,Account & Plan Management,Billing & Payment,0.2846,True,Low
+3001114,@sprintcare 5G shows on my Android at my house but speeds are slower than 2Mbps.,Network & Connectivity,Device & Technical Support,0.5481,False,Low
+3002890,@Ask_Spectrum if I don't get a resolution today I am cancelling 4 lines on my account.,Cancellation & Retention,Account & Plan Management,0.9666,False,Low
+3002182,@Ask_Spectrum you're billing me under the wrong name. Tried to fix this multiple times.,Account & Plan Management,Billing & Payment,0.8356,False,Medium
+3001047,@TMobileHelp getting 10Mbps download speeds during peak hours on my street. Unacceptable for 1Gbps.,Network & Connectivity,Device & Technical Support,0.359,True,Low
+3000540,@VerizonSupport a $75 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9723,False,Low
+3002735,@TMobileHelp competitor offered me 200Mbps unlimited for $25 less. Have a week to decide.,Cancellation & Retention,Billing & Payment,0.3305,True,Low
+3002907,@VerizonSupport I switched 2 weeks ago and you're still charging me $120. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6518,False,Medium
+3002258,@VerizonSupport added 3 lines 3 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.545,False,Medium
+3002604,@TMobileHelp I cancelled 2 weeks ago and just got another bill for $30. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8519,False,Medium
+3000880,@sprintcare I'm getting 5Mbps on a 200Mbps plan in my area. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.8478,False,Low
+3002928,@TMobileHelp competitor offered me unlimited unlimited for $75 less. Have a month to decide.,Cancellation & Retention,Billing & Payment,0.3412,True,Low
+3002693,@Ask_Spectrum competitor is offering 1Gbps for $50 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3458,True,Low
+3001036,@TMobileHelp restarted the router several times at my house and still getting 10Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.892,False,Medium
+3001103,@sprintcare restarted the router several times on my street and still getting 10Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.9101,False,Medium
+3000717,@sprintcare my connection drops every 20 minutes on my street. I've restarted the modem 3 times.,Network & Connectivity,Device & Technical Support,0.667,False,Low
+3002649,@VerizonSupport I never signed a new contract but you're charging a $150 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5419,False,Low
+3000135,@sprintcare I cancelled my service last month and you still charged me $20. Fix this now.,Billing & Payment,Cancellation & Retention,0.4894,True,Medium
+3001934,@TMobileHelp porting my number in has been stuck in pending for 5 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3818,True,Medium
+3002687,@TMobileHelp this is my last warning. Fix the issue or I'm cancelling 4 lines on my account.,Cancellation & Retention,Account & Plan Management,0.897,False,Low
+3000753,@TMobileHelp getting 8Mbps download speeds during peak hours on my street. Unacceptable for 1Gbps.,Network & Connectivity,Device & Technical Support,0.3675,True,Low
+3002901,@TMobileHelp competitor offered me 200Mbps unlimited for $25 less. Have 3 days to decide.,Cancellation & Retention,Billing & Payment,0.4146,True,Medium
+3000603,@VerizonSupport can't make or receive calls on my street. This has been going on for a week.,Network & Connectivity,Device & Technical Support,0.4532,True,Low
+3002671,@TMobileHelp competitor is offering 1Gbps for $40 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3655,True,Low
+3002682,@VerizonSupport porting my number out tomorrow. Please make sure my account is ready for that.,Cancellation & Retention,Account & Plan Management,0.8848,False,Low
+3002165,@VerizonSupport porting my number in has been stuck in pending for 4 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3818,True,Medium
+3000615,@sprintcare my upload speed is 8Mbps on a 100Mbps plan everywhere I go. Problem in my area?,Network & Connectivity,Account & Plan Management,0.8038,False,Low
+3002719,@TMobileHelp I cancelled 5 days ago and just got another bill for $75. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8296,False,Medium
+3002120,@TMobileHelp the website won't let me update my payment method. Been trying for 10 days.,Account & Plan Management,Billing & Payment,0.6231,False,Medium
+3001827,@TMobileHelp the promo you offered me online won't apply when I try to check out.,Account & Plan Management,Billing & Payment,0.2846,True,Low
+3001838,@sprintcare the promo you offered me online won't apply when I try to check out.,Account & Plan Management,Billing & Payment,0.2846,True,Low
+3000006,@sprintcare I cancelled my service last month and you still charged me $120. Fix this now.,Billing & Payment,Cancellation & Retention,0.5104,False,Medium
+3000381,@VerizonSupport being charged $20 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.614,False,Low
+3002093,@sprintcare porting my number in has been stuck in pending for a week. Is this normal?,Account & Plan Management,Cancellation & Retention,0.4016,True,Low
+3001110,@VerizonSupport my router keeps losing connection overnight everywhere I go. Have to restart it every morning.,Network & Connectivity,Device & Technical Support,0.6511,False,Medium
+3002596,@Ask_Spectrum I was promised no cancellation fee but now you're saying there is one of $50. Explain.,Cancellation & Retention,Billing & Payment,0.5323,False,Low
+3002656,@sprintcare I never signed a new contract but you're charging a $20 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5683,False,Low
+3001908,@TMobileHelp the website won't let me update my payment method. Been trying for 3 weeks.,Account & Plan Management,Billing & Payment,0.6654,False,Medium
+3001004,@Ask_Spectrum my router keeps losing connection overnight on my street. Have to restart it every morning.,Network & Connectivity,Device & Technical Support,0.7462,False,Medium
+3001058,@VerizonSupport restarted the router twice on my street and still getting 2Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.9103,False,Medium
+3002452,@sprintcare want to downgrade to a cheaper plan instead of cancelling. What are my options?,Cancellation & Retention,Account & Plan Management,0.7064,False,Low
+3002316,@sprintcare porting my number in has been stuck in pending for 5 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3818,True,Medium
+3001156,@TMobileHelp I'm getting 1Mbps on a unlimited plan on my street. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.9445,False,Low
+3002463,@VerizonSupport I switched 3 days ago and you're still charging me $25. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6027,False,Medium
+3002620,@TMobileHelp porting my number out tomorrow. Please make sure my account is ready for that.,Cancellation & Retention,Account & Plan Management,0.8848,False,Low
+3002193,@TMobileHelp porting my number in has been stuck in pending for 4 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3818,True,Medium
+3000844,@ATT can't make or receive calls at home. This has been going on for a week.,Network & Connectivity,Device & Technical Support,0.413,True,Low
+3001195,@Ask_Spectrum signal drops every time I'm on my street. This is terrible.,Network & Connectivity,Device & Technical Support,0.2979,True,Medium
+3000702,@TMobileHelp can't load anything on LTE everywhere I go. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.771,False,Low
+3002734,@sprintcare I switched 10 days ago and you're still charging me $30. Cancel the account now.,Cancellation & Retention,Account & Plan Management,0.6336,False,Medium
+3000955,@ATT WiFi is so slow tonight I can't even load a webpage in my area. What is happening?,Network & Connectivity,Device & Technical Support,0.5651,False,Low
+3000630,@sprintcare connection keeps timing out on my street every since last night. Router shows all green lights.,Network & Connectivity,Device & Technical Support,0.4379,True,Medium
+3002197,@TMobileHelp you're billing me under the wrong name. Tried to fix this 4 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3000726,@ATT my upload speed is 1Mbps on a 200Mbps plan everywhere I go. Problem in my area?,Network & Connectivity,Account & Plan Management,0.7428,False,Low
+3002376,@TMobileHelp porting my number in has been stuck in pending for 2 weeks. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3929,True,Medium
+3000785,@TMobileHelp 5G shows on my device in my area but speeds are slower than 2Mbps.,Network & Connectivity,Device & Technical Support,0.665,False,Low
+3000250,@Ask_Spectrum a $15 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9765,False,Low
+3002879,@sprintcare if I don't get a resolution today I am cancelling 3 lines on my account.,Cancellation & Retention,Account & Plan Management,0.9666,False,Low
+3002653,@ATT I cancelled 5 days ago and just got another bill for $25. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8593,False,Medium
+3002611,@ATT this is my last warning. Fix the issue or I'm cancelling 3 lines on my account.,Cancellation & Retention,Account & Plan Management,0.897,False,Low
+3002530,@Ask_Spectrum competitor is offering unlimited for $20 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.301,True,Low
+3002109,@sprintcare the website won't let me update my payment method. Been trying for 2 weeks.,Account & Plan Management,Billing & Payment,0.6654,False,Medium
+3002932,@TMobileHelp I cancelled 3 days ago and just got another bill for $25. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8593,False,Medium
+3002448,@TMobileHelp this is my last warning. Fix the issue or I'm cancelling 2 lines on my account.,Cancellation & Retention,Account & Plan Management,0.897,False,Low
+3002057,@sprintcare the website won't let me update my payment method. Been trying for 3 days.,Account & Plan Management,Billing & Payment,0.6979,False,Medium
+3002096,@ATT the website won't let me update my payment method. Been trying for 3 weeks.,Account & Plan Management,Billing & Payment,0.6654,False,Medium
+3000066,@sprintcare I cancelled my service last month and you still charged me $15. Fix this now.,Billing & Payment,Cancellation & Retention,0.5142,False,Medium
+3002631,@ATT I never signed a new contract but you're charging a $40 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5292,False,Low
+3002353,@TMobileHelp you're billing me under the wrong name. Tried to fix this 3 times.,Account & Plan Management,Billing & Payment,0.8711,False,Low
+3002244,@VerizonSupport added 4 lines 5 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.545,False,Medium
+3000864,@VerizonSupport my router keeps losing connection overnight at work. Have to restart it every morning.,Network & Connectivity,Device & Technical Support,0.6724,False,Medium
+3002727,@VerizonSupport I cancelled 4 days ago and just got another bill for $25. Stop charging me.,Cancellation & Retention,Billing & Payment,0.8593,False,Medium
+3001978,@Ask_Spectrum porting my number in has been stuck in pending for 4 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3818,True,Medium
+3001006,@VerizonSupport my speed test shows 8Mbps when I'm paying for 500Mbps fiber at work. Seriously?,Network & Connectivity,Device & Technical Support,0.3082,True,Low
+3002425,@ATT porting my number out tomorrow. Please make sure my account is ready for that.,Cancellation & Retention,Account & Plan Management,0.8848,False,Low
+3002661,@TMobileHelp I never signed a new contract but you're charging a $120 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5318,False,Low
+3000167,@VerizonSupport being charged $75 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.5948,False,Low
+3001854,@Ask_Spectrum added 2 lines 10 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5471,False,Medium
+3002119,@ATT porting my number in has been stuck in pending for 10 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3436,True,Medium
+3002127,@ATT porting my number in has been stuck in pending for a week. Is this normal?,Account & Plan Management,Cancellation & Retention,0.4016,True,Low
+3002782,@TMobileHelp this is my last warning. Fix the issue or I'm cancelling all my lines on my account.,Cancellation & Retention,Account & Plan Management,0.8065,False,Low
+3001914,@Ask_Spectrum added 3 lines 3 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.545,False,Medium
+3002669,@TMobileHelp competitor offered me 1Gbps unlimited for $20 less. Have a week to decide.,Cancellation & Retention,Account & Plan Management,0.2621,True,Low
+3001848,@Ask_Spectrum you cancelled one of my lines without my permission. I need it restored.,Account & Plan Management,Cancellation & Retention,0.6863,False,Low
+3001129,@Ask_Spectrum I'm getting 8Mbps on a 200Mbps plan at work. Can someone look into this?,Network & Connectivity,Account & Plan Management,0.9081,False,Low
+3000909,@VerizonSupport my upload speed is 1Mbps on a 500Mbps plan at home. Problem in my area?,Network & Connectivity,Account & Plan Management,0.7743,False,Low
+3002752,@Ask_Spectrum competitor offered me 1Gbps unlimited for $25 less. Have 3 weeks to decide.,Cancellation & Retention,Billing & Payment,0.3716,True,Medium
+3002382,@VerizonSupport porting my number in has been stuck in pending for 5 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3818,True,Medium
+3000960,@sprintcare my router keeps losing connection overnight at work. Have to restart it every morning.,Network & Connectivity,Device & Technical Support,0.6724,False,Medium
+3000374,@ATT I cancelled my service last month and you still charged me $50. Fix this now.,Billing & Payment,Cancellation & Retention,0.4971,True,Medium
+3000714,@sprintcare speed went from 500Mbps to 1Mbps after your last maintenance. What happened?,Network & Connectivity,Device & Technical Support,0.2709,True,Low
+3002051,@ATT porting my number in has been stuck in pending for 4 days. Is this normal?,Account & Plan Management,Cancellation & Retention,0.3818,True,Medium
+3000930,@ATT WiFi is so slow tonight I can't even load a webpage on my street. What is happening?,Network & Connectivity,Device & Technical Support,0.781,False,Low
+3001090,@VerizonSupport can't load anything on LTE at home. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.8196,False,Low
+3002892,@sprintcare I never signed a new contract but you're charging a $15 early termination fee.,Cancellation & Retention,Account & Plan Management,0.5337,False,Low
+3000810,@TMobileHelp my upload speed is 2Mbps on a 100Mbps plan at work. Problem in my area?,Network & Connectivity,Account & Plan Management,0.8233,False,Low
+3002335,@ATT added 2 lines 4 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.545,False,Medium
+3001837,@VerizonSupport added 3 lines 10 days ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5471,False,Medium
+3001100,@ATT restarted the router 3 times everywhere I go and still getting 1Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.8891,False,Medium
+3000168,@TMobileHelp being charged $150 per month more than my contract states. Please fix it.,Billing & Payment,Account & Plan Management,0.6151,False,Low
+3002856,@VerizonSupport I was promised no cancellation fee but now you're saying there is one of $100. Explain.,Cancellation & Retention,Billing & Payment,0.544,False,Low
+3000706,@Ask_Spectrum can't load anything on LTE at home. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.8196,False,Low
+3000773,@Ask_Spectrum my upload speed is 2Mbps on a 1Gbps plan at home. Problem in my area?,Network & Connectivity,Account & Plan Management,0.7774,False,Low
+3002538,@ATT please send me a written confirmation that my account has been cancelled.,Cancellation & Retention,Account & Plan Management,0.9024,False,Low
+3002025,@Ask_Spectrum the promo you offered me online won't apply when I try to check out.,Account & Plan Management,Billing & Payment,0.2846,True,Low
+3000080,@sprintcare a $120 charge appeared on my account that I don't recognize. Please investigate.,Billing & Payment,Account & Plan Management,0.9732,False,Low
+3002254,@Ask_Spectrum added 2 lines a week ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5467,False,Medium
+3001136,@ATT can't load anything on LTE in my area. WiFi is fine. Something is wrong.,Network & Connectivity,Device & Technical Support,0.7152,False,Low
+3001197,@VerizonSupport I have 4 bars of LTE at home but my data isn't working. Something is wrong.,Network & Connectivity,Device & Technical Support,0.3628,True,Low
+3002836,@sprintcare competitor offered me 200Mbps unlimited for $100 less. Have 2 days to decide.,Cancellation & Retention,Billing & Payment,0.3932,True,Medium
+3002143,@ATT added 3 lines 2 weeks ago and still can't activate them. What is going on?,Account & Plan Management,Device & Technical Support,0.5568,False,Medium
+3002697,@Ask_Spectrum competitor is offering 1Gbps for $25 less per month. Match it or I'm gone.,Cancellation & Retention,Billing & Payment,0.3862,True,Low
+3001130,@Ask_Spectrum restarted the router several times in my area and still getting 1Mbps. Need help.,Network & Connectivity,Device & Technical Support,0.8751,False,Medium

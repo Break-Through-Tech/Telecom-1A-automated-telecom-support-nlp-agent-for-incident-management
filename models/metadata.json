@@ -1,0 +1,24 @@
+{
+  "model": "LogisticRegression (balanced class weights)",
+  "vectorizer": "TfidfVectorizer(ngram_range=(1, 2), min_df=2, sublinear_tf=True)",
+  "trained_on": "train.csv",
+  "train_rows": 19056,
+  "vocabulary_size": 39840,
+  "classes": [
+    "Account & Plan Management",
+    "Billing & Payment",
+    "Cancellation & Retention",
+    "Device & Technical Support",
+    "Network & Connectivity"
+  ],
+  "class_weights": {
+    "Account & Plan Management": 1.8244135950215414,
+    "Billing & Payment": 1.5511599511599512,
+    "Cancellation & Retention": 2.734002869440459,
+    "Device & Technical Support": 0.460178700796909,
+    "Network & Connectivity": 0.7884153909805544
+  },
+  "validation_accuracy": 0.9912,
+  "validation_macro_f1": 0.9893,
+  "sklearn_version": "1.9.1"
+}
