@@ -11,6 +11,7 @@
 |------------------|---------------|--------------------------------------------------------------------------|
 | Akhila Mahidhara  | @akhilaM24    | Data exploration, visualization, overall project coordination, model selection, hyperparameter tuning, model training and optimization        |
 | Zara Raza        | @zrzraz       | Data preprocessing, feature engineering, data validation, model evaluation, performance analysis, results interpretation                 |
+| Aura Wilson        | @       |                                                                                                                                              |
 
 ---
 
