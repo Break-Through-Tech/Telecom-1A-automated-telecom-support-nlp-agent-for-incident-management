@@ -9,8 +9,8 @@
 
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
-| Akhila Mahidhara  | @akhilaM24    | Data exploration, visualization, overall project coordination, model selection, hyperparameter tuning, model training and optimization        |
-| Zara Raza        | @zrzraz       | Data preprocessing, feature engineering, data validation, model evaluation, performance analysis, results interpretation                 |
+| Akhila Mahidhara  | @akhilaM24    | 	Data exploration, visualization, project coordination, model selection, model training and optimization, AI agent development, LLM integration, Streamlit application development      |
+| Zara Raza        | @zrzraz       | Data preprocessing, feature engineering, data validation, class weighting, model evaluation, performance analysis, error analysis, results interpretation, research documentation                |
 | Aura Wilson        | @       |                                                                                                                                              |
 
 ---
