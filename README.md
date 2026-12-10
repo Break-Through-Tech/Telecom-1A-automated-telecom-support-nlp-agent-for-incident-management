@@ -17,15 +17,11 @@
 
 ## 🎯 **Project Highlights**
 
-- Developed TelcoTriage, an AI-powered telecom customer-support agent, as part of the Break Through Tech AI Studio program in partnership with Verizon.
+- Developed TelcoTriage, a hybrid AI-powered telecom customer-support agent through the Break Through Tech AI Studio program in partnership with Verizon, combining machine learning, rule-based decision-making, and generative AI.
 - Conducted exploratory data analysis and preprocessing on 76,404 customer-support tweets, producing a cleaned and deduplicated modeling dataset of 23,820 tweets.
-- Trained and evaluated three supervised machine learning models using TF-IDF feature extraction, selecting Logistic Regression based on its superior macro F1 score and class-level performance.
-- Achieved 80% classification accuracy and a 79.6% macro F1 score on 3,000 separate test tweets, exceeding Verizon's 70% classification accuracy target by 10 percentage points.
-- Improved Logistic Regression validation macro F1 from 96.8% to 98.9% through class weighting.
-- Developed a hybrid AI agent combining traditional machine learning, rule-based urgency scoring, confidence-based human escalation, and generative AI.
-- Integrated Qwen 2.5 3B, Ollama, and smolagents into an interactive Streamlit application supporting individual customer requests and batch CSV processing.
-- Implemented a confidence-based escalation mechanism that flagged 16% of test requests for human review, achieving 83.2% classification accuracy on non-escalated requests.
-- Conducted error analysis, class-level evaluation, and challenging-message testing to identify limitations and opportunities for improving automated customer-support workflows.
+- Trained and evaluated three supervised machine learning models using TF-IDF, selecting Logistic Regression and improving its validation macro F1 score from 96.8% to 98.9% through class weighting.
+- Achieved 80% classification accuracy and a 79.6% macro F1 score on 3,000 separate test tweets, exceeding Verizon's 70% accuracy target by 10 percentage points.
+- Integrated Qwen 2.5 3B, Ollama, and smolagents into an interactive Streamlit application supporting response generation, urgency scoring, ticket creation, batch processing, and confidence-based escalation, which flagged 16% of test requests for human review.
 ---
 
 ## 👩🏽‍💻 **Setup and Installation**
