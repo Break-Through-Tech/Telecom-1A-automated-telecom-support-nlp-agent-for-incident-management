@@ -475,6 +475,18 @@ We also evaluated the agent through batch testing and manually constructed chall
 | GitHub Issues & Projects | Milestone planning and task management |
 ---
 
+
+### Code Highlights
+
+| File | Description |
+|---|---|
+| [app.py](app.py) | Streamlit interface for individual and batch customer-support analysis. |
+| [agent.py](agent.py) | Classification, urgency scoring, response generation, confidence-based escalation, and ticket creation. |
+| [preprocess.py](preprocess.py) | Text cleaning and TF-IDF feature transformation. |
+| [train_model.py](train_model.py) | Trains the weighted Logistic Regression classifier and saves model artifacts. |
+| [requirements.txt](requirements.txt) | Python dependencies required to run the project. |
+
+
 ## 📈 **Results & Key Findings**
 
 ### Model Validation Performance
