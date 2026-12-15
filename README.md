@@ -160,8 +160,6 @@ The test suite evaluates components of the customer-support agent.
 
 ## 🏗️ **Project Overview**
 
-## Project Overview
-
 TelcoTriage is an AI-powered telecom customer-support agent developed as part of the Break Through Tech AI Studio program in partnership with Verizon. Throughout the Fall 2026 semester, our team, Telecom 1A, worked under the guidance of our Verizon Challenge Advisor, who provided industry context and feedback throughout the development process.
 
 Our objective was to develop an NLP-based system capable of automatically classifying customer-support requests, determining their urgency, generating response drafts, creating structured support tickets, and flagging uncertain cases for human review.
@@ -204,8 +202,6 @@ These benefits represent potential operational improvements demonstrated through
 | Final Evaluation | Testing & Analysis | Batch evaluation on 3,000 test tweets, class-level error analysis, confidence analysis, challenging-message testing, and identification of limitations |
 
 ## 📊 **Data Exploration**
-
-## Data Exploration
 
 ### Dataset
 
@@ -315,8 +311,6 @@ This finding became particularly important when interpreting the difference betw
 
 ## 🧠 **Model Development**
 
-## Model Development
-
 ### Models Evaluated
 
 We trained and evaluated three supervised machine learning models for multiclass text classification.
@@ -397,8 +391,6 @@ Macro F1 was selected as our primary model selection metric because it assigns e
 Logistic Regression was selected as our final classification model due to its superior validation performance, consistent recall across all five categories, and ability to provide class probability estimates for confidence-based escalation.
 
 ### AI Agent Development
-
-## AI Agent Development
 
 After selecting Logistic Regression as our classification model, we integrated it into an AI-powered customer-support agent.
 
