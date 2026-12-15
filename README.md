@@ -26,13 +26,135 @@
 
 ## 👩🏽‍💻 **Setup and Installation**
 
-**Provide step-by-step instructions so someone else can run your code and reproduce your results. Depending on your setup, include:**
+### Prerequisites
 
-* How to clone the repository
-* How to install dependencies
-* How to set up the environment
-* How to access the dataset(s)
-* How to run the notebook or scripts
+- Python 3 and pip
+- Git
+- Ollama (optional, for AI-generated customer-support responses)
+- Google Colab (for data exploration and model experimentation)
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Break-Through-Tech/Telecom-1A-automated-telecom-support-nlp-agent-for-incident-management.git
+
+cd Telecom-1A-automated-telecom-support-nlp-agent-for-incident-management
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+Activate the virtual environment:
+
+**macOS/Linux:**
+
+```bash
+source .venv/bin/activate
+```
+
+**Windows (PowerShell):**
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+### 3. Install Dependencies
+
+Install the required Python libraries using the provided `requirements.txt` file.
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+The main dependencies include pandas, NumPy, scikit-learn, joblib, Matplotlib, Streamlit, smolagents, LiteLLM, and pytest.
+
+### 4. Access the Dataset
+
+The original dataset is available through Kaggle:
+
+[Customer Support on Twitter](https://www.kaggle.com/datasets/thoughtvector/customer-support-on-twitter)
+
+Our project uses telecom-specific classification labels provided by our Verizon Challenge Advisor.
+
+The modeling dataset was cleaned, filtered, deduplicated, and divided into training and validation datasets. A separate dataset of 3,000 tweets was used for test evaluation.
+
+The original Kaggle dataset alone does not contain the project-specific classification labels.
+
+### 5. Load or Train the Classification Model
+
+The application uses a trained Logistic Regression classifier and TF-IDF vectorizer stored in the `models/` directory.
+
+If the trained model artifacts are unavailable, run the model training script after obtaining the required labeled datasets:
+
+```bash
+python train_model.py
+```
+
+### 6. Configure Ollama (Optional)
+
+To enable AI-generated customer-support responses, install Ollama from:
+
+[https://ollama.com/download](https://ollama.com/download)
+
+Download the Qwen 2.5 3B language model:
+
+```bash
+ollama pull qwen2.5:3b
+```
+
+If Ollama is not already running, start its local server:
+
+```bash
+ollama serve
+```
+
+The agent connects to Ollama at `http://localhost:11434`.
+
+If Ollama is unavailable, the application automatically uses template-based responses. Classification, urgency scoring, ticket generation, and confidence-based escalation remain available.
+
+### 7. Run the Streamlit Application
+
+From the repository's root directory, execute:
+
+```bash
+streamlit run app.py
+```
+
+Open the application in your browser:
+
+[http://localhost:8501](http://localhost:8501)
+
+### 8. Use the Application
+
+The application supports two modes:
+
+**Single Tweet Analysis**
+
+- Enter a customer-support message or select a provided example.
+- View the predicted category, confidence score, and urgency level.
+- Review the suggested customer-support response and generated support ticket.
+- Identify requests flagged for human review.
+
+**Batch CSV Processing**
+
+- Upload a CSV file containing a `text` column.
+- Include an optional `label` column to evaluate classification accuracy.
+- Review classification results, urgency distributions, and escalation rates.
+- Download the processed results as a CSV file.
+
+### 9. Run Automated Tests
+
+Execute the project's automated test suite:
+
+```bash
+python -m pytest
+```
+
+The test suite evaluates components of the customer-support agent.
+
 
 ---
 
