@@ -309,6 +309,21 @@ Our analysis found that approximately 86–96% of tweets within each training-so
 
 This finding became particularly important when interpreting the difference between validation and test performance.
 
+### EDA Visualizations
+
+#### Target Class Distribution
+
+![Target Class Distribution](target_distribution.png)
+
+Device & Technical Support represents 43.41% of the filtered dataset, while Cancellation & Retention represents only 7.31%. This class imbalance informed our decision to incorporate balanced class weights during model training.
+
+#### Keyword Overlap Across Categories
+
+![Keyword Overlap](keyword_overlap.png)
+
+Between 86% and 96% of tweets contain keywords associated with their assigned category. This suggests potential keyword-based labeling bias, which may contribute to high validation performance and reduced generalization.
+
+
 ## 🧠 **Model Development**
 
 ### Models Evaluated
